@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- 1. PROPER HTML5 DOCUMENT STRUCTURE & METADATA -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Bites: Intergalactic Cafe</title>
+
+  <!-- Google Fonts for a futuristic yet super readable space-cafe look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS for clean, modern, responsive layout -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS Styling (can also be moved to a separate style.css file if required) -->
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #0b0f19;
+      color: #f1f5f9;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    /* Subtle starry gradient background */
+    .space-bg {
+      background: radial-gradient(circle at top right, #1e1b4b 0%, #0b0f19 55%, #090d16 100%);
+    }
+
+    /* Glowing card hover effect */
+    .cosmic-card {
+      background: rgba(30, 41, 59, 0.7);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      backdrop-filter: blur(8px);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .cosmic-card:hover {
+      transform: translateY(-4px);
+      border-color: #38bdf8;
+      box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.25);
+    }
+
+    /* Star rating button styling */
+    .star-btn {
+      font-size: 2rem;
+      cursor: pointer;
+      transition: transform 0.15s ease, color 0.15s ease;
+      color: #475569;
+    }
+
+    .star-btn.active,
+    .star-btn:hover {
+      color: #facc15;
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body class="space-bg min-h-screen flex flex-col">
+
+  <!-- =========================================================
+       2. HEADER & NAVIGATION BAR (<header> and <nav>)
+       ========================================================= -->
+  <header class="sticky top-0 z-50 bg-slate-950/90 border-b border-indigo-500/30 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <!-- Cafe Brand Logo & Title -->
+      <div class="flex items-center gap-3">
+        <span class="text-3xl" role="img" aria-label="Rocket">🚀</span>
+        <div>
+          <h1 class="text-xl sm:text-2xl font-extrabold bg-gradient-to-r from-sky-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
+            COSMIC BITES
+          </h1>
+          <p class="text-xs text-slate-400 tracking-wider uppercase">Intergalactic Cafe • Orbit Station 7</p>
+        </div>
+      </div>
+
+      <!-- Navigation Links (<nav>) linking to page sections -->
+      <nav aria-label="Main Navigation" class="flex flex-wrap justify-center gap-2 sm:gap-5 text-sm font-semibold">
+        <a href="#menu" class="px-3 py-2 rounded-lg hover:bg-indigo-600/30 hover:text-sky-300 transition">Menu</a>
+        <a href="#calculator" class="px-3 py-2 rounded-lg hover:bg-indigo-600/30 hover:text-sky-300 transition">Bill Calculator</a>
+        <a href="#media" class="px-3 py-2 rounded-lg hover:bg-indigo-600/30 hover:text-sky-300 transition">Cafe Media</a>
+        <a href="#feedback" class="px-3 py-2 rounded-lg hover:bg-indigo-600/30 hover:text-sky-300 transition">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       3. MAIN CONTENT AREA (<main>)
+       ========================================================= -->
+  <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-8 space-y-14">
+
+    <!-- HERO BANNER & PERSONALIZED GREETING SECTION -->
+    <section class="cosmic-card rounded-2xl p-6 sm:p-10 text-center space-y-5">
+      <span class="inline-block px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest bg-sky-500/20 text-sky-300 border border-sky-400/30">
+        Grade 8 Computer Science Project
+      </span>
+
+      <h2 id="welcomeHeading" class="text-3xl sm:text-5xl font-extrabold text-white leading-tight">
+        Welcome, Space Traveler!
+      </h2>
+
+      <p class="max-w-2xl mx-auto text-slate-300 text-base sm:text-lg">
+        Refuel your spaceship with asteroid burgers, nebula smoothies, and zero-gravity desserts.
+        Click below to personalize your visit or start building your galactic order!
+      </p>
+
+      <!-- Button demonstrating Window prompt() method -->
+      <div class="flex flex-wrap justify-center gap-4 pt-2">
+        <button
+          id="personalizeBtn"
+          type="button"
+          onclick="askTravelerName()"
+          class="px-6 py-3 rounded-xl font-bold bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white shadow-lg shadow-sky-500/25 transition cursor-pointer">
+          🧑‍🚀 Enter Your Astronaut Name
+        </button>
+
+        <a
+          href="#menu"
+          class="px-6 py-3 rounded-xl font-bold bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-600 transition">
+          🍔 Explore Menu
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. INTERACTIVE MENU & LIVE ORDER CART (<section> & <article>)
+         Includes 3+ <img> tags with alt, src, width/height & fallbacks
+         ========================================================= -->
+    <section id="menu" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-800 pb-4">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-sky-400">1. Galactic Menu</h2>
+          <p class="text-slate-400 text-sm">Click "Add to Order" to update your live tray total using JavaScript variables &amp; operators.</p>
+        </div>
+        <span class="text-xs text-purple-300 font-semibold">All prices in Galactic Credits ($)</span>
+      </div>
+
+      <!-- Menu Grid: 3 Food Cards (<article>) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- MENU ITEM 1 -->
+        <article class="cosmic-card rounded-2xl overflow-hidden flex flex-col">
+          <!-- NOTE FOR STUDENT: To use your own local image file, replace src="..." with src="images/nebula-burger.jpg" -->
+          <img
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+            alt="Supernova Double Burger with glowing cheese"
+            onerror="this.onerror=null; this.src='https://placehold.co/600x400/1e1b4b/38bdf8?text=Supernova+Burger';"
+            class="w-full h-48 object-cover">
+
+          <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <h3 class="text-lg font-bold text-white">Supernova Burger</h3>
+                <span class="text-sky-400 font-extrabold text-lg">$12.50</span>
+              </div>
+              <p class="text-sm text-slate-300">
+                Double flame-grilled meteor patty, cheddar rings, starlight sauce, and toasted brioche bun.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onclick="addToOrder('Supernova Burger', 12.50)"
+              class="w-full py-2.5 px-4 rounded-xl font-bold bg-indigo-600 hover:bg-indigo-500 text-white transition cursor-pointer">
+              + Add to Order ($12.50)
+            </button>
+          </div>
+        </article>
+
+        <!-- MENU ITEM 2 -->
+        <article class="cosmic-card rounded-2xl overflow-hidden flex flex-col">
+          <!-- NOTE FOR STUDENT: To use your own local image file, replace src="..." with src="images/galaxy-shake.jpg" -->
+          <img
+            src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=80"
+            alt="Milky Way Berry Smoothie with whipped cream"
+            onerror="this.onerror=null; this.src='https://placehold.co/600x400/311042/f472b6?text=Milky+Way+Shake';"
+            class="w-full h-48 object-cover">
+
+          <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <h3 class="text-lg font-bold text-white">Milky Way Shake</h3>
+                <span class="text-sky-400 font-extrabold text-lg">$6.00</span>
+              </div>
+              <p class="text-sm text-slate-300">
+                Swirled blueberry and dragonfruit nebula smoothie topped with edible silver stardust.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onclick="addToOrder('Milky Way Shake', 6.00)"
+              class="w-full py-2.5 px-4 rounded-xl font-bold bg-indigo-600 hover:bg-indigo-500 text-white transition cursor-pointer">
+              + Add to Order ($6.00)
+            </button>
+          </div>
+        </article>
+
+        <!-- MENU ITEM 3 -->
+        <article class="cosmic-card rounded-2xl overflow-hidden flex flex-col">
+          <!-- NOTE FOR STUDENT: To use your own local image file, replace src="..." with src="images/comet-pizza.jpg" -->
+          <img
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+            alt="Saturn Ring Pepperoni Pizza slice"
+            onerror="this.onerror=null; this.src='https://placehold.co/600x400/1e293b/facc15?text=Saturn+Ring+Pizza';"
+            class="w-full h-48 object-cover">
+
+          <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <h3 class="text-lg font-bold text-white">Saturn Ring Pizza</h3>
+                <span class="text-sky-400 font-extrabold text-lg">$15.00</span>
+              </div>
+              <p class="text-sm text-slate-300">
+                Crispy asteroid-crust pizza loaded with mozzarella rings, pepperoni craters, and basil.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onclick="addToOrder('Saturn Ring Pizza', 15.00)"
+              class="w-full py-2.5 px-4 rounded-xl font-bold bg-indigo-600 hover:bg-indigo-500 text-white transition cursor-pointer">
+              + Add to Order ($15.00)
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- LIVE ORDER SUMMARY BOX (Updated dynamically by JavaScript) -->
+      <div class="cosmic-card rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="space-y-1 text-center md:text-left">
+          <h3 class="text-xl font-bold text-purple-300">🛸 Your Current Space Tray</h3>
+          <p id="orderListText" class="text-sm text-slate-300">No items added yet. Click any menu item above!</p>
+          <p class="text-lg font-bold text-white pt-1">
+            Items: <span id="itemCountDisplay" class="text-sky-400">0</span> |
+            Total Cost: <span id="totalCostDisplay" class="text-emerald-400">$0.00</span>
+          </p>
+        </div>
+
+        <!-- Buttons demonstrating Window confirm() and alert() methods -->
+        <div class="flex flex-wrap justify-center gap-3">
+          <button
+            type="button"
+            onclick="placeOrder()"
+            class="px-5 py-3 rounded-xl font-bold bg-emerald-600 hover:bg-emerald-500 text-white transition cursor-pointer">
+            ✅ Place Order
+          </button>
+
+          <button
+            type="button"
+            onclick="clearOrder()"
+            class="px-5 py-3 rounded-xl font-bold bg-rose-600/80 hover:bg-rose-600 text-white transition cursor-pointer">
+            🗑️ Reset Tray
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERACTIVE MEAL & SPLIT-BILL CALCULATOR (<section>)
+         Demonstrates parseFloat(), parseInt(), and JS Operators
+         ========================================================= -->
+    <section id="calculator" class="space-y-6">
+      <div class="border-b border-slate-800 pb-4">
+        <h2 class="text-2xl sm:text-3xl font-bold text-sky-400">2. Meal Price &amp; Split-Bill Calculator</h2>
+        <p class="text-slate-400 text-sm">
+          Uses <code class="text-pink-400">parseFloat()</code> for decimal prices and <code class="text-pink-400">parseInt()</code> for whole-number quantities and crew members.
+        </p>
+      </div>
+
+      <div class="cosmic-card rounded-2xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <!-- Input Form -->
+        <form id="billForm" onsubmit="calculateMealBill(event)" class="space-y-4">
+          <div>
+            <label for="mealPriceInput" class="block text-sm font-semibold text-slate-200 mb-1">
+              Meal Price ($ per item) — <span class="text-xs text-sky-400">Converted with parseFloat()</span>
+            </label>
+            <input
+              type="number"
+              id="mealPriceInput"
+              step="0.01"
+              min="0.01"
+              placeholder="e.g. 12.50"
+              required
+              class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-sky-400">
+          </div>
+
+          <div>
+            <label for="quantityInput" class="block text-sm font-semibold text-slate-200 mb-1">
+              Quantity of Meals — <span class="text-xs text-purple-400">Converted with parseInt()</span>
+            </label>
+            <input
+              type="number"
+              id="quantityInput"
+              min="1"
+              placeholder="e.g. 3"
+              required
+              class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-sky-400">
+          </div>
+
+          <div>
+            <label for="friendsInput" class="block text-sm font-semibold text-slate-200 mb-1">
+              Number of Friends Splitting the Bill — <span class="text-xs text-purple-400">Converted with parseInt()</span>
+            </label>
+            <input
+              type="number"
+              id="friendsInput"
+              min="1"
+              value="1"
+              placeholder="e.g. 2"
+              required
+              class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-sky-400">
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3.5 rounded-xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white shadow-lg transition cursor-pointer">
+            🧮 Calculate Galactic Bill
+          </button>
+        </form>
+
+        <!-- Calculator Output Receipt -->
+        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <h3 class="text-lg font-bold text-sky-300 border-b border-slate-800 pb-2">🧾 Receipt Breakdown</h3>
+
+          <div class="space-y-2 text-sm sm:text-base">
+            <div class="flex justify-between">
+              <span class="text-slate-400">Subtotal (Price × Quantity):</span>
+              <span id="calcSubtotal" class="font-bold text-white">$0.00</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-400">Space Station Tax (10%):</span>
+              <span id="calcTax" class="font-bold text-amber-300">$0.00</span>
+            </div>
+            <div class="flex justify-between border-t border-slate-800 pt-2 text-lg">
+              <span class="font-bold text-slate-200">Grand Total:</span>
+              <span id="calcGrandTotal" class="font-extrabold text-emerald-400">$0.00</span>
+            </div>
+            <div class="flex justify-between bg-indigo-950/60 p-3 rounded-xl border border-indigo-500/30 mt-3">
+              <span class="font-semibold text-indigo-200">Cost Per Person:</span>
+              <span id="calcPerPerson" class="font-extrabold text-sky-300 text-lg">$0.00</span>
+            </div>
+          </div>
+
+          <p id="discountBadge" class="text-xs text-center text-slate-400 pt-1">
+            Tip: Orders of $30.00 or more qualify for a free Cosmic Sticker!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. MULTIMEDIA SECTION (<audio> and <video> elements)
+         ========================================================= -->
+    <section id="media" class="space-y-6">
+      <div class="border-b border-slate-800 pb-4">
+        <h2 class="text-2xl sm:text-3xl font-bold text-sky-400">3. Cafe Lounge Audio &amp; Kitchen Video</h2>
+        <p class="text-slate-400 text-sm">Demonstrates HTML5 <code class="text-pink-400">&lt;audio controls&gt;</code> and <code class="text-pink-400">&lt;video controls&gt;</code> elements.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- HTML5 AUDIO ELEMENT -->
+        <div class="cosmic-card rounded-2xl p-6 space-y-4">
+          <h3 class="text-lg font-bold text-purple-300">🎵 Cosmic Lounge Ambience</h3>
+          <p class="text-sm text-slate-300">
+            Listen to our relaxing space-station synthesizer chime while you browse the menu!
+          </p>
+
+          <!-- HTML5 <audio> tag with controls attribute -->
+          <!-- NOTE FOR STUDENT: You can also replace src with a local MP3 file like src="audio/space-music.mp3" -->
+          <audio id="cafeAudio" controls class="w-full rounded-lg">
+            <source src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Example.ogg" type="audio/ogg">
+            Your browser does not support the HTML5 audio element.
+          </audio>
+
+          <!-- Extra interactive Web Audio synth button so sound always works even offline -->
+          <button
+            type="button"
+            onclick="playSpaceChime()"
+            class="px-4 py-2 rounded-xl text-sm font-semibold bg-purple-600/40 hover:bg-purple-600/60 text-purple-200 border border-purple-400/40 transition cursor-pointer">
+            🔊 Play Offline Space Synth Chime
+          </button>
+        </div>
+
+        <!-- HTML5 VIDEO ELEMENT -->
+        <div class="cosmic-card rounded-2xl p-6 space-y-4">
+          <h3 class="text-lg font-bold text-sky-300">🎬 Inside Orbit Station 7</h3>
+          <p class="text-sm text-slate-300">
+            Watch a quick preview of the starry view outside our cafe windows.
+          </p>
+
+          <!-- HTML5 <video> tag with controls, width, and poster attributes -->
+          <!-- NOTE FOR STUDENT: You can replace src with a local MP4 file like src="video/cafe-promo.mp4" -->
+          <video
+            controls
+            width="100%"
+            poster="https://placehold.co/640x360/0f172a/38bdf8?text=Cosmic+Bites+Video+Preview"
+            class="rounded-xl border border-slate-700 w-full max-h-52 object-cover">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            Your browser does not support the HTML5 video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. INTERACTIVE RATING & FEEDBACK SECTION (<section>)
+         ========================================================= -->
+    <section id="feedback" class="space-y-6">
+      <div class="border-b border-slate-800 pb-4">
+        <h2 class="text-2xl sm:text-3xl font-bold text-sky-400">4. Rate Your Galactic Experience</h2>
+        <p class="text-slate-400 text-sm">Click a star below to leave an instant review!</p>
+      </div>
+
+      <div class="cosmic-card rounded-2xl p-6 sm:p-8 text-center space-y-4">
+        <div id="starContainer" class="flex justify-center gap-3" role="group" aria-label="Star Rating">
+          <button type="button" class="star-btn" onclick="rateCafe(1)" aria-label="1 Star">★</button>
+          <button type="button" class="star-btn" onclick="rateCafe(2)" aria-label="2 Stars">★</button>
+          <button type="button" class="star-btn" onclick="rateCafe(3)" aria-label="3 Stars">★</button>
+          <button type="button" class="star-btn" onclick="rateCafe(4)" aria-label="4 Stars">★</button>
+          <button type="button" class="star-btn" onclick="rateCafe(5)" aria-label="5 Stars">★</button>
+        </div>
+
+        <p id="ratingMessage" class="text-base font-semibold text-slate-300">
+          Select 1 to 5 stars to rate Cosmic Bites!
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       8. FOOTER SECTION (<footer>)
+       ========================================================= -->
+  <footer class="bg-slate-950 border-t border-slate-800 py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-4 text-center text-sm text-slate-400 space-y-1">
+      <p class="font-semibold text-slate-200">Cosmic Bites: Intergalactic Cafe © 2026</p>
+      <p>Created for Grade 8 Computer Science — Term 2 Creative Interactive Website Project</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       9. JAVASCRIPT LOGIC (Well-commented for easy explanation!)
+       Can also be saved in a separate script.js file if required
+       ========================================================= -->
+  <script>
+    // =========================================================
+    // A. JAVASCRIPT VARIABLES (Storing website state & data)
+    // =========================================================
+    let customerName = "Space Traveler"; // String variable for visitor's name
+    let totalCost = 0;                   // Number variable for total cart price
+    let itemCount = 0;                   // Number variable for count of items ordered
+    let orderedItems = [];               // Array variable to store item names
+    const TAX_RATE = 0.10;               // Constant variable (10% space tax)
+
+    // =========================================================
+    // B. WINDOW OBJECT METHOD: prompt()
+    // Asks the visitor for their name and personalizes the page
+    // =========================================================
+    function askTravelerName() {
+      // Use window.prompt() to get text input from the user
+      let enteredName = window.prompt("Welcome to Cosmic Bites! What is your astronaut name?", customerName);
+
+      // Check if the user entered a valid name (not null and not empty)
+      if (enteredName !== null && enteredName.trim() !== "") {
+        customerName = enteredName.trim();
+        document.getElementById("welcomeHeading").textContent = "Welcome aboard, Commander " + customerName + "!";
+        window.alert("Greetings, Commander " + customerName + "! Enjoy 100% zero-gravity dining today.");
+      }
+    }
+
+    // =========================================================
+    // C. INTERACTIVE MENU ORDERING (Variables & += Operator)
+    // =========================================================
+    function addToOrder(itemName, itemPrice) {
+      // Use += operator to add price and increment item count
+      totalCost += itemPrice;
+      itemCount += 1;
+      orderedItems.push(itemName);
+
+      // Update the webpage HTML dynamically
+      document.getElementById("itemCountDisplay").textContent = itemCount;
+      document.getElementById("totalCostDisplay").textContent = "$" + totalCost.toFixed(2);
+      document.getElementById("orderListText").textContent = "Tray items: " + orderedItems.join(", ");
+    }
+
+    // =========================================================
+    // D. WINDOW OBJECT METHODS: confirm() and alert()
+    // =========================================================
+    function placeOrder() {
+      // Use === comparison operator to check if tray is empty
+      if (itemCount === 0) {
+        window.alert("Your space tray is empty! Please add at least one item from the menu first.");
+        return;
+      }
+
+      // Use window.confirm() to ask for user confirmation
+      let isConfirmed = window.confirm(
+        "Commander " + customerName + ", confirm your order of " + itemCount +
+        " item(s) for $" + totalCost.toFixed(2) + "?"
+      );
+
+      if (isConfirmed) {
+        window.alert("🚀 Order Confirmed! Our kitchen robots are preparing your meal for " + customerName + "!");
+        resetOrderData();
+      }
+    }
+
+    function clearOrder() {
+      if (itemCount === 0) {
+        window.alert("Your tray is already empty!");
+        return;
+      }
+
+      // Ask before clearing the order
+      if (window.confirm("Are you sure you want to empty your space tray?")) {
+        resetOrderData();
+      }
+    }
+
+    function resetOrderData() {
+      totalCost = 0;
+      itemCount = 0;
+      orderedItems = [];
+      document.getElementById("itemCountDisplay").textContent = "0";
+      document.getElementById("totalCostDisplay").textContent = "$0.00";
+      document.getElementById("orderListText").textContent = "No items added yet. Click any menu item above!";
+    }
+
+    // =========================================================
+    // E. parseFloat(), parseInt(), AND ARITHMETIC OPERATORS
+    // Calculates meal subtotal, tax, grand total, and split bill
+    // =========================================================
+    function calculateMealBill(event) {
+      event.preventDefault(); // Prevents form from refreshing the page
+
+      // 1. Convert text input into numbers using parseFloat() and parseInt()
+      let price = parseFloat(document.getElementById("mealPriceInput").value);
+      let quantity = parseInt(document.getElementById("quantityInput").value, 10);
+      let friends = parseInt(document.getElementById("friendsInput").value, 10);
+
+      // 2. Validate that all converted inputs are valid positive numbers
+      if (isNaN(price) || isNaN(quantity) || isNaN(friends) || price <= 0 || quantity <= 0 || friends <= 0) {
+        window.alert("Please enter valid positive numbers in all calculator fields!");
+        return;
+      }
+
+      // 3. Perform math using JavaScript operators (*, +, /)
+      let subtotal = price * quantity;         // Multiplication operator (*)
+      let taxAmount = subtotal * TAX_RATE;     // Multiplication operator (*)
+      let grandTotal = subtotal + taxAmount;   // Addition operator (+)
+      let perPerson = grandTotal / friends;    // Division operator (/)
+
+      // 4. Display results formatted to 2 decimal places
+      document.getElementById("calcSubtotal").textContent = "$" + subtotal.toFixed(2);
+      document.getElementById("calcTax").textContent = "$" + taxAmount.toFixed(2);
+      document.getElementById("calcGrandTotal").textContent = "$" + grandTotal.toFixed(2);
+      document.getElementById("calcPerPerson").textContent = "$" + perPerson.toFixed(2);
+
+      // 5. Use >= comparison operator to check for bonus reward
+      let badge = document.getElementById("discountBadge");
+      if (grandTotal >= 30) {
+        badge.textContent = "🎉 Awesome! Your order is $30 or more — you unlocked a FREE Cosmic Hologram Sticker!";
+        badge.className = "text-xs text-center text-emerald-400 font-bold pt-1";
+      } else {
+        badge.textContent = "Tip: Orders of $30.00 or more qualify for a free Cosmic Sticker!";
+        badge.className = "text-xs text-center text-slate-400 pt-1";
+      }
+    }
+
+    // =========================================================
+    // F. INTERACTIVE STAR RATING SYSTEM
+    // =========================================================
+    function rateCafe(stars) {
+      const starButtons = document.querySelectorAll(".star-btn");
+      const messageEl = document.getElementById("ratingMessage");
+
+      // Highlight selected stars
+      starButtons.forEach((btn, index) => {
+        if (index < stars) {
+          btn.classList.add("active");
+        } else {
+          btn.classList.remove("active");
+        }
+      });
+
+      // Personalized thank-you message
+      messageEl.textContent = "Thank you, " + customerName + "! You rated Cosmic Bites " + stars + " out of 5 stars! ⭐";
+    }
+
+    // =========================================================
+    // G. BUILT-IN WEB AUDIO SYNTH CHIME (Works 100% Offline)
+    // =========================================================
+    function playSpaceChime() {
+      try {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6 cosmic chord
+        notes.forEach((freq, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime + idx * 0.15);
+          gain.gain.setValueAtTime(0.12, audioCtx.currentTime + idx * 0.15);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + idx * 0.15 + 0.6);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(audioCtx.currentTime + idx * 0.15);
+          osc.stop(audioCtx.currentTime + idx * 0.15 + 0.6);
+        });
+      } catch (e) {
+        window.alert("Audio playback is blocked by your browser settings.");
+      }
+    }
+  </script>
+</body>
+</html>

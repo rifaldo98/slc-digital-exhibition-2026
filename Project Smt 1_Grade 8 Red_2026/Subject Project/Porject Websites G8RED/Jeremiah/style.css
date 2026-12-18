@@ -1,0 +1,71 @@
+/* Overall page front, background color, and spacing */
+body {
+	font-family: Arial, san-serif;
+	background-color: #eef4f8;
+	color: #222222;
+	margin: 0;
+	padding: 0;
+}
+
+/* Top Banner */
+header {
+	background-color: #1b4965;
+	color: white;
+	text-align: center;
+	padding: 30px 20px;
+}
+
+header a {
+	color: #cae9ff;
+	text-decoration: none;
+	font-weight: bold;
+	margin: 0 10 px;
+}
+
+header a:hover [
+    text-decoration: underline;
+}
+
+/* Main container centered on the screen*/
+main {
+	max-width: 800px;
+	margin: 30px auto;
+	padding: 0 20px;
+}
+
+/* Destination cards */
+.destination-card {
+	background-color: white;
+	border-radius: 10px;
+	padding: 25px;
+	margin-bottom: 25px;
+	box-shadow: 0 4px 10 px rgba(0, 0, 0, 0.1);
+}
+
+.destination-card h2 {
+	color: #1b4965;
+	margin-top: 0;
+}
+
+/* Interactive buttons */
+button {
+	background-color: #0077b6;
+	color: white;
+	border: none;
+	padding: 12px 20px;
+	font-size: 16px;
+	border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #023e8a;
+}
+
+/* Bottom footer */
+footer {
+    text-align: center;
+    padding: 20px;	
+	color: #555555;
+	font-size: 14px;
+}

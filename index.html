@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" data-static>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2c">
+  <title>SLC Digital Exhibition 2026 · Highfield Bekasi</title>
+  <link rel="icon" href="exhibition.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M4 9a8.5 8.5 0 0 1 14-3l3 4M3 14l3 4a8.5 8.5 0 0 0 14-3"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6m0 6v6h-6M3 15v6h6"/></symbol>
+    <symbol id="contract" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6M9 21v-6H3"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18M7 15h2m3 0h1"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+      <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+    </symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></symbol>
+    <symbol id="keyShift" viewBox="0 0 24 24"><path d="M12 3 2 13h6v8h8v-8h6Z"/></symbol>
+    <symbol id="keyDelete" viewBox="0 0 24 24"><path d="M9 4h13v16H9L2 12Z M12 9l6 6m0-6-6 6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 13h6m-6 4h4"/></symbol>
+    <symbol id="web" viewBox="0 0 24 24"><rect x="1" y="3" width="22" height="18" rx="2"/><path d="M1 8h22m-7 4 2.5 2.5L16 17M8 12l-2.5 2.5L8 17m5-6-2 7M5 5.5h.1m3 0h.1"/></symbol>
+    <symbol id="image" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="m3 18 6-6 4 4 3-3 6 6"/><circle cx="16" cy="8" r="2"/></symbol>
+    <symbol id="audio" viewBox="0 0 24 24"><path d="M9 18V5l12-3v13M9 9l12-3"/><ellipse cx="5.5" cy="18" rx="3.5" ry="3"/><ellipse cx="17.5" cy="15" rx="3.5" ry="3"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/></symbol>
+    <symbol id="presentation" viewBox="0 0 24 24"><path d="M2 3h20M4 3v13h16V3m-8 13v3l-4 3m4-3 4 3M8 12l3-3 2 2 4-4"/></symbol>
+    <symbol id="spreadsheet" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 9v12m6-12v12"/></symbol>
+
+    <!-- Decorative academic motifs for the six grade navigation cards. -->
+    <symbol id="medallion" viewBox="0 0 140 140">
+      <circle cx="70" cy="70" r="56" fill="#f7f0df" stroke="none"/>
+      <circle cx="70" cy="70" r="61" stroke="#dbc89d" stroke-width=".85" stroke-dasharray="125 18 23 68 124 28" transform="rotate(19 70 70)"/>
+      <g fill="#bc9247" stroke="none">
+        <path d="M21 14q1 10 9 11-8 1-9 11-1-10-9-11 8-1 9-11m99 79q1 10 8 11-7 1-8 10-1-9-8-10 7-1 8-11M114 18q0 6 6 7-6 0-6 7-1-7-6-7 5-1 6-7"/>
+        <circle cx="10" cy="40" r="1.8"/><circle cx="127" cy="86" r="1.5"/><circle cx="37" cy="119" r="1.6"/>
+      </g>
+    </symbol>
+    <symbol id="grade7" viewBox="0 0 100 100">
+      <path d="M50 35Q34 22 12 26v47q20-4 38 7 18-11 38-7V26Q66 22 50 35zm0 0v45M12 33l-6 2v45q20-5 40 4h8q20-9 40-4V35l-6-2"/>
+      <path class="fine" d="M19 34q13-1 24 6m-24 1q13-1 24 6m-24 1q13-1 24 6m-24 1q13-1 24 6m-24 1q13-1 18 3m20-25q12-7 24-6m-24 13q12-7 24-6m-24 13q12-7 24-6m-24 13q12-7 24-6m-24 13q8-6 17-6M50 22V9m-9 16-6-9m24 9 6-9"/>
+    </symbol>
+    <symbol id="grade8" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="31"/>
+      <path d="M64 22C83 15 94 14 96 20c5 15-84 81-92 60-2-6 5-16 16-27"/>
+      <path class="fine" d="M12 79C38 68 78 38 91 21M21 43q26-4 38-22M27 30q9 0 15-10M19 51q37-7 47-26M21 58q34-6 50-30M41 79q22-6 39-35M56 80q13-6 23-20"/>
+      <circle cx="82" cy="77" r="5"/><path d="M15 12v14m-7-7h14m10-12v7m-3-4h6"/>
+    </symbol>
+    <symbol id="grade9" viewBox="0 0 100 100">
+      <ellipse cx="50" cy="50" rx="44" ry="16"/><ellipse cx="50" cy="50" rx="44" ry="16" transform="rotate(60 50 50)"/>
+      <ellipse cx="50" cy="50" rx="44" ry="16" transform="rotate(120 50 50)"/>
+      <g fill="currentColor"><circle cx="50" cy="50" r="5"/><circle cx="23" cy="63" r="3"/><circle cx="69" cy="18" r="3"/><circle cx="68" cy="82" r="3"/></g>
+    </symbol>
+    <symbol id="grade10" viewBox="0 0 100 100">
+      <path d="M45 23V10h10v13m-12 9L18 85l11-9 20-38m7-6 24 53-11-9-20-38M19 84l-3 6m64-6 3 6"/>
+      <circle cx="50" cy="30" r="9"/><circle cx="50" cy="30" r="3"/>
+      <path d="M20 52q30 20 60 0m-61-4-3 8m65-8 3 8"/>
+      <path class="fine" d="M50 48v21m-4-4h8M12 66Q4 31 36 23m28 0q32 8 24 43M34 84q16 7 32 0" stroke-dasharray="3 4"/>
+    </symbol>
+    <symbol id="grade11" viewBox="0 0 100 100">
+      <path d="M15 12h70v7H15zM34 31a8 8 0 1 1-8-11h48a8 8 0 1 1-8 11M31 36v6h38v-6M34 42l-3 34h38l-3-34M28 76h44v6H28zM22 82h56v6H22z"/>
+      <path class="fine" d="M34 28H66M34 35H66M42 45l-1 27m9-27v27m8-27 1 27"/>
+      <circle cx="26" cy="28" r="3"/><circle cx="74" cy="28" r="3"/>
+    </symbol>
+    <symbol id="grade12" viewBox="0 0 100 100">
+      <path d="M3 37 50 17l47 20-47 20zM21 45v21q29 21 58 0V45M50 37l39 11v19m-3 5-2 11h10l-2-11"/>
+      <path class="fine" d="M21 59q29 22 58 0m-53-9v12m5-9v12m5-10v12m5-10v12m5-10v11"/>
+      <circle cx="89" cy="69" r="3.5"/><ellipse cx="50" cy="36" rx="4" ry="2"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="#home" aria-label="Highfield Bekasi exhibition home">Highfield Bekasi</a>
+      <span class="edition">SLC Digital Exhibition <b>2026</b></span>
+      <nav aria-label="Exhibition controls">
+        <button id="refreshButton" class="action" title="Refresh projects" aria-label="Refresh projects">
+          <svg class="icon"><use href="#refresh"/></svg><span>Refresh Projects</span>
+        </button>
+        <button id="fullscreen" class="action outline" title="Fullscreen" aria-label="Fullscreen">
+          <svg class="icon"><use href="#expand"/></svg><span>Fullscreen</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <p id="notice" role="alert" hidden></p>
+    <section id="home">
+      <div class="hero">
+        <div class="wrap heroInner">
+          <div class="heroText">
+            <p class="eyebrow">Student Led Conference 2026</p>
+            <h1>A Showcase of<br>Learning &amp; <em>Creativity.</em></h1>
+            <p class="intro">Discover the ideas, projects, and creative achievements of our students.</p>
+            <div class="meta">
+              <span><svg class="icon"><use href="#calendar"/></svg>Panen Karya — Semester 1, 2026</span>
+              <span><svg class="icon"><use href="#layers"/></svg><strong id="total">Scanning…</strong></span>
+            </div>
+          </div>
+          <img src="exhibition.png" class="art" alt="" fetchpriority="high">
+        </div>
+      </div>
+      <div class="wrap grades">
+        <div class="sectionHead">
+          <h2>Explore by Grade</h2>
+          <a href="#all" class="allLink"><svg class="icon"><use href="#grid"/></svg>View All Projects</a>
+        </div>
+        <div id="gradeGrid"></div>
+      </div>
+    </section>
+    <section id="collection" hidden>
+      <div class="collectionHead">
+        <div class="wrap">
+          <a href="#home" class="back"><svg class="icon"><use href="#arrow"/></svg>Back to Home</a>
+          <div class="collectionTitle"><h1 id="collectionName" tabindex="-1"></h1><span id="collectionSize"></span></div>
+        </div>
+      </div>
+      <div class="wrap galleryBody">
+        <div class="filters">
+          <label class="search"><svg class="icon"><use href="#search"/></svg>
+            <input id="query" type="search" placeholder="Search students, projects or files" aria-label="Search students, projects or files" autocomplete="off" inputmode="none" spellcheck="false" aria-controls="searchKeyboard">
+          </label>
+          <select id="grade" aria-label="Grade"><option value="all">All grades</option></select>
+          <div class="groups" role="group" aria-label="Class group">
+            <button data-group="all" aria-pressed="true">All groups</button>
+            <button data-group="Red" aria-pressed="false">Red</button>
+            <button data-group="White" aria-pressed="false">White</button>
+          </div>
+          <select id="format" aria-label="File type"><option value="all">All file types</option></select>
+        </div>
+        <div class="summary"><p id="resultCount" role="status"></p><button id="clear">Clear filters</button></div>
+        <div id="gallery"></div>
+        <div id="empty" hidden><svg class="icon"><use href="#layers"/></svg><h2></h2><p></p><a href="#all" class="primary">View All Projects</a></div>
+        <button id="more" class="primary" hidden>Load More</button>
+        <div id="searchKeyboard" role="group" aria-label="On-screen search keyboard" hidden></div>
+      </div>
+    </section>
+  </main>
+  <dialog id="details" aria-labelledby="projectTitle">
+    <div class="dialogHeader">
+      <button class="back" id="backGallery"><svg class="icon"><use href="#arrow"/></svg>Back to Gallery</button>
+      <button class="square" id="close" aria-label="Close project"><svg class="icon"><use href="#cross"/></svg></button>
+    </div>
+    <div class="detailBody">
+      <div id="cover"></div>
+      <div class="detailInfo">
+        <div id="badges"></div>
+        <h2 id="projectTitle"></h2>
+        <p id="owner"></p>
+        <button type="button" class="primary" id="openProject">Open Project<svg class="icon"><use href="#arrow"/></svg></button>
+        <p id="webNote" hidden>External images need an internet connection.</p>
+        <h3 id="filesTitle">Available files</h3>
+        <div id="files"></div>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="previewTitle">
+    <div class="dialogHeader">
+      <button class="back" id="backProject"><svg class="icon"><use href="#arrow"/></svg>Back to Project</button>
+      <strong id="previewTitle"></strong>
+      <button type="button" class="action" id="save" aria-label="Download original file"><svg class="icon"><use href="#download"/></svg><span>Download original</span></button>
+    </div>
+    <div id="stage"></div>
+  </dialog>
+  <template id="documentTemplate">
+    <div class="documentView">
+      <div class="documentTools" role="group" aria-label="Document controls">
+        <button data-do="prev" aria-label="Previous page" title="Previous page"><svg class="icon"><use href="#arrow"/></svg></button>
+        <input type="number" min="1" value="1" aria-label="Page number">
+        <span data-pages></span>
+        <button data-do="next" aria-label="Next page" title="Next page"><svg class="icon"><use href="#arrow"/></svg></button>
+        <button data-do="less" aria-label="Zoom out" title="Zoom out">−</button>
+        <button data-do="fit" title="Fit whole page">Fit page</button>
+        <button data-do="more" aria-label="Zoom in" title="Zoom in">+</button>
+      </div>
+      <div class="documentScroll" tabindex="0" aria-label="Document page">
+        <div class="documentPage"></div>
+      </div>
+      <div class="documentStatus" role="status"></div>
+    </div>
+  </template>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

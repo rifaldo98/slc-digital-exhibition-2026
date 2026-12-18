@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: 'unsafe-inline';
+img-src 'self' data: blob: https:; frame-src 'self'; connect-src 'none'; object-src 'none';
+base-uri 'none'; form-action 'none'">
+  <title>My website</title>
+</head>
+<frameset rows="15%, 85%">
+  <frame src="Header.html" name="headerFrame" marginheight="50">
+
+  <frameset cols="23%, 77%">
+    <frame src="Menu.html" name="menuFrame" marginheight="40">
+    <frame src="home.html" name="mainFrame">
+  </frameset>
+</frameset>
+</html>

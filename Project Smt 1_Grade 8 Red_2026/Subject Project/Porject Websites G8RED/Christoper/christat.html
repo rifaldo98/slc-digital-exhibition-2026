@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html>
+<head><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: 'unsafe-inline';
+img-src 'self' data: blob: https:; frame-src 'self'; connect-src 'none'; object-src 'none';
+base-uri 'none'; form-action 'none'">
+    <title>Explore The World</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        nav {
+            background-color: navy;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            padding: 25px;
+        }
+
+        .place {
+            background-color: white;
+            margin: 15px auto;
+            padding: 15px;
+            width: 80%;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 250px;
+            height: 160px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore The World</h1>
+        <p>Discover beautiful places around the world!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#places">Places</a>
+        <a href="#calculator">Calculator</a>
+    </nav>
+
+    <section id="home">
+
+        <h2>Welcome to My Website!</h2>
+
+        <p>
+            Do you love travelling?
+            Let's explore some beautiful places together!
+        </p>
+
+        <button onclick="welcome()">
+            Click Me!
+        </button>
+
+    </section>
+
+
+    <section id="places">
+
+        <h2>Beautiful Places</h2>
+
+        <div class="place">
+
+            <h3>Bali, Indonesia</h3>
+
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600"
+                 alt="Bali">
+
+            <p>Bali is famous for its beaches and beautiful nature.</p>
+
+            <button onclick="showBali()">
+                Learn More
+            </button>
+
+        </div>
+
+
+        <div class="place">
+
+            <h3>Paris, France</h3>
+
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600"
+                 alt="Paris">
+
+            <p>Paris is famous for the Eiffel Tower.</p>
+
+            <button onclick="showParis()">
+                Learn More
+            </button>
+
+        </div>
+
+
+        <div class="place">
+
+            <h3>Switzerland</h3>
+
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600"
+                 alt="Switzerland">
+
+            <p>Switzerland has beautiful mountains and lakes.</p>
+
+            <button onclick="showSwitzerland()">
+                Learn More
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section id="calculator">
+
+        <h2>Travel Budget Calculator</h2>
+
+        <p>Calculate how much money you need for your trip!</p>
+
+        <p>Cost per day:</p>
+
+        <input type="number" id="cost" placeholder="Enter cost">
+
+        <p>Number of days:</p>
+
+        <input type="number" id="days" placeholder="Enter days">
+
+        <br><br>
+
+        <button onclick="calculate()">
+            Calculate
+        </button>
+
+        <p id="result">Your result will appear here.</p>
+
+    </section>
+
+
+    <section>
+
+        <h2>Travel Music</h2>
+
+        <p>Listen to some music while exploring!</p>
+
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                    type="audio/mpeg">
+        </audio>
+
+    </section>
+
+
+    <footer>
+        <p>Explore The World | My HTML Project</p>
+    </footer>
+
+
+    <script>
+
+        // Variables
+        let name = "Traveller";
+        let destination = "Bali";
+
+        // Welcome button
+        function welcome() {
+
+            name = prompt("What is your name?");
+
+            alert("Welcome to my website " + name + "!");
+
+        }
+
+        // Bali button
+        function showBali() {
+
+            alert("Bali is a beautiful island in Indonesia!");
+
+        }
+
+        // Paris button
+        function showParis() {
+
+            alert("Paris is the capital city of France!");
+
+        }
+
+        // Switzerland button
+        function showSwitzerland() {
+
+            alert("Switzerland is famous for its mountains!");
+
+        }
+
+        // Calculator
+        function calculate() {
+
+            let cost = parseFloat(
+                document.getElementById("cost").value
+            );
+
+            let days = parseInt(
+                document.getElementById("days").value
+            );
+
+            let total = cost * days;
+
+            alert("Your total budget is $" + total);
+
+            document.getElementById("result").innerHTML =
+                "Your total budget is $" + total;
+
+        }
+
+        // Confirm message
+        window.onload = function() {
+
+            confirm("Welcome! Do you want to explore the world?");
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naila Ayudia Azzahra | Interactive Computer Science Website</title>
+  <style>
+    :root {
+      --bg-color: #fefce8;
+      --card-bg: #ffffff;
+      --primary: #eab308;
+      --secondary: #854d0e;
+      --accent: #fde047;
+      --accent-dark: #ca8a04;
+      --text-main: #422006;
+      --text-muted: #713f12;
+      --border-radius: 14px;
+    }
+
+    body.warm-cream-theme {
+      --bg-color: #fffbeb;
+      --primary: #d97706;
+      --secondary: #78350f;
+      --accent: #fcd34d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      transition: background-color 0.3s ease;
+    }
+
+    header {
+      background-color: #fef08a;
+      color: var(--secondary);
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 4px solid var(--primary);
+      box-shadow: 0 4px 10px rgba(133, 77, 14, 0.12);
+    }
+
+    .header-inner {
+      max-width: 1050px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--secondary);
+    }
+
+    .logo span {
+      color: var(--accent-dark);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+    }
+
+    nav a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent-dark);
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 2rem auto;
+      padding: 0 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+    }
+
+    section {
+      background: var(--card-bg);
+      border-radius: var(--border-radius);
+      padding: 1.8rem;
+      border-top: 4px solid var(--primary);
+      box-shadow: 0 6px 18px rgba(133, 77, 14, 0.08);
+    }
+
+    h1, h2, h3 {
+      color: var(--secondary);
+      margin-bottom: 0.8rem;
+    }
+
+    h2 {
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.25rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 1.8rem;
+      align-items: center;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .welcome-badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--secondary);
+      padding: 0.3rem 0.85rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+    }
+
+    .info-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 1rem 0;
+    }
+
+    .pill {
+      background: #fefce8;
+      border: 1px solid #fde047;
+      padding: 0.35rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.2rem;
+    }
+
+    button {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s, opacity 0.2s;
+    }
+
+    button:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    button.yellow-btn {
+      background-color: #fde047;
+      color: var(--secondary);
+      border: 1px solid #eab308;
+      font-weight: 700;
+    }
+
+    .hero-photo {
+      text-align: center;
+    }
+
+    .hero-photo img {
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 4px solid var(--accent);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.3rem;
+    }
+
+    .gallery-card {
+      background: #fefce8;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid #fef08a;
+      text-align: center;
+      padding-bottom: 0.9rem;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 195px;
+      object-fit: cover;
+      border-bottom: 3px solid var(--primary);
+    }
+
+    .gallery-card h3 {
+      font-size: 1.05rem;
+      margin: 0.75rem 0.5rem 0.3rem;
+    }
+
+    .gallery-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      padding: 0 0.8rem;
+    }
+
+    .subjects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .subject-card {
+      background: #fefce8;
+      border: 1px solid #fef08a;
+      border-left: 6px solid var(--primary);
+      padding: 1.2rem;
+      border-radius: 10px;
+    }
+
+    .subject-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .subject-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .video-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    video {
+      width: 100%;
+      max-width: 680px;
+      border-radius: 12px;
+      background: #000;
+      border: 3px solid var(--primary);
+      box-shadow: 0 4px 14px rgba(133, 77, 14, 0.15);
+    }
+
+    .cheer-box {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: #fefce8;
+      padding: 0.8rem 1.2rem;
+      border-radius: 10px;
+      border: 1px solid #fde047;
+    }
+
+    .tool-box {
+      background: #fefce8;
+      border: 1px solid #fef08a;
+      padding: 1.4rem;
+      border-radius: 12px;
+      max-width: 650px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.3rem;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid #eab308;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      background: #ffffff;
+    }
+
+    .result-display {
+      margin-top: 1rem;
+      padding: 0.85rem;
+      background: #ffffff;
+      border-left: 4px solid var(--primary);
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .quiz-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      background: #fefce8;
+      border: 2px solid #fde047;
+      padding: 1.2rem;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #fef08a;
+      color: var(--secondary);
+      border-top: 4px solid var(--primary);
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">Naila<span>'sWorld</span>.html</div>
+      <nav>
+        <ul>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#hobbies">My Hobbies</a></li>
+          <li><a href="#subjects">Favorite Subjects</a></li>
+          <li><a href="#gymnastics">Gymnastics Video</a></li>
+          <li><a href="#calculator">Score Calculator</a></li>
+          <li><a href="#quiz">Pop-Up Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <article>
+        <span class="welcome-badge" id="greetingBadge">Welcome, Visitor!</span>
+        <h1>About Me</h1>
+        <p>
+          Welcome to my Interactive Computer Science Website ! My name is <strong>Naila Ayudia Azzahra</strong>,
+          i'm <strong>13 years old</strong> and i go to school at <strong>Highfield Bekasi</strong>.
+          My hobby is <strong>Singing while playing the piano</strong> and <strong>Gymnastics</strong>.
+          My favorite subject is <strong>Math</strong>, <strong>Biology</strong> and a little of <strong>Chemistry</strong>.
+        </p>
+
+        <div class="info-pills">
+          <span class="pill">👤 Naila Ayudia Azzahra</span>
+          <span class="pill">🎂 13 Years Old</span>
+          <span class="pill">🏫 Highfield Bekasi</span>
+        </div>
+
+        <div class="hero-buttons">
+          <button onclick="personalizeGreeting()">Personalize Greeting (Prompt)</button>
+          <button class="yellow-btn" onclick="toggleTheme()">Switch Yellow Shade</button>
+        </div>
+      </article>
+
+      <div class="hero-photo">
+        <img src="WhatsApp Image 2026-11-24 at 04.06.09.jpeg" alt="Naila Ayudia Azzahra" />
+      </div>
+    </section>
+
+    <section id="hobbies">
+      <h2>My Hobbies</h2>
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80" alt="Gymnastics" />
+          <h3>1. Gymnastics</h3>
+          <p>Training and competing across all artistic gymnastics events—vault, uneven bars, balance beam, and floor exercise.</p>
+        </article>
+
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=600&q=80" alt="Playing the Piano" />
+          <h3>2. Playing the Piano</h3>
+          <p>Playing melodies and chords on the piano to accompany my favorite songs.</p>
+        </article>
+
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=80" alt="Singing" />
+          <h3>3. Singing</h3>
+          <p>Singing along while playing the piano in my free time.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="subjects">
+      <h2>My Favorite Subjects</h2>
+      <div class="subjects-grid">
+        <article class="subject-card">
+          <h3>📐 Mathematics (Math)</h3>
+          <p>I love solving equations, working with numbers, and using logic—which also helps when writing JavaScript calculators!</p>
+        </article>
+
+        <article class="subject-card">
+          <h3>🧬 Biology</h3>
+          <p>Learning about how the human body, muscles, and living organisms work makes gymnastics training even more interesting.</p>
+        </article>
+
+        <article class="subject-card">
+          <h3>🧪 A Little of Chemistry</h3>
+          <p>Exploring elements, reactions, and how science explains everyday things around us.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gymnastics">
+      <h2>My Gymnastics Video</h2>
+      <p style="margin-bottom: 1rem;">
+        This is me at <strong>11 years old</strong> competing in gymnastics! I train and compete across all events (vault, uneven bars, balance beam, and floor). Other competitions this year I didn't capture, which were a little bit harder.
+      </p>
+      <div class="video-container">
+        <video controls>
+          <source src="WhatsApp Video 2026-11-24 at 04.14.56.mp4" type="video/mp4" />
+          Your browser does not support the HTML5 video tag.
+        </video>
+
+        <div class="cheer-box">
+          <button class="yellow-btn" onclick="addCheer()">👏 Cheer for Naila!</button>
+          <span id="cheerText">Total Cheers: <strong>0</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator">
+      <h2>Gymnastics Score Calculator (Math + JavaScript)</h2>
+      <div class="tool-box">
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">
+          Calculate a gymnastics score for any event (Vault, Bars, Beam, or Floor) using <code>parseFloat()</code> and <code>parseInt()</code>: <em>(Difficulty + Execution) - Deductions</em>.
+        </p>
+        <div class="form-row">
+          <div>
+            <label for="difficultyScore">Difficulty (D-Score):</label>
+            <input type="text" id="difficultyScore" placeholder="e.g. 4.5" />
+          </div>
+          <div>
+            <label for="executionScore">Execution (E-Score):</label>
+            <input type="text" id="executionScore" placeholder="e.g. 8.85" />
+          </div>
+          <div>
+            <label for="deductionScore">Deductions:</label>
+            <input type="text" id="deductionScore" placeholder="e.g. 0.30" />
+          </div>
+        </div>
+        <button onclick="calculateGymScore()">Calculate Final Score</button>
+        <button class="yellow-btn" onclick="resetCalculator()">Reset</button>
+        <div class="result-display" id="gymScoreResult">Final Score: --</div>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>Quick Quiz About Naila (Window Methods)</h2>
+      <div class="quiz-banner">
+        <div>
+          <h3>Test Your Knowledge!</h3>
+          <p>Click the button to play a pop-up quiz using <code>prompt()</code>, <code>parseInt()</code>, and <code>alert()</code>.</p>
+        </div>
+        <button class="yellow-btn" onclick="startTriviaQuiz()">Start Pop-Up Quiz</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Naila Ayudia Azzahra (Grade 8 — Highfield Bekasi) | Computer Science Term 2 Project</p>
+  </footer>
+
+  <script>
+    let visitorName = "Visitor";
+    let cheerCounter = 0;
+    let isLightYellow = true;
+
+    function personalizeGreeting() {
+      let inputName = window.prompt("Hi! I'm Naila. What is your name?");
+      if (inputName !== null && inputName.trim() !== "") {
+        visitorName = inputName.trim();
+        document.getElementById("greetingBadge").textContent = "Welcome, " + visitorName + "!";
+        window.alert("Nice to meet you, " + visitorName + "! Welcome to my Interactive Computer Science Website.");
+      } else {
+        window.alert("No name entered — keeping your badge as 'Visitor'!");
+      }
+    }
+
+    function addCheer() {
+      cheerCounter += 1;
+      document.getElementById("cheerText").innerHTML =
+        "Total Cheers: <strong>" + cheerCounter + "</strong> 🎉";
+    }
+
+    function toggleTheme() {
+      isLightYellow = !isLightYellow;
+      if (isLightYellow) {
+        document.body.classList.remove("warm-cream-theme");
+      } else {
+        document.body.classList.add("warm-cream-theme");
+      }
+    }
+
+    function calculateGymScore() {
+      let dScore = parseFloat(document.getElementById("difficultyScore").value);
+      let eScore = parseFloat(document.getElementById("executionScore").value);
+      let deductions = parseFloat(document.getElementById("deductionScore").value);
+
+      if (isNaN(dScore) || isNaN(eScore) || isNaN(deductions)) {
+        window.alert("Please enter valid numbers in all three score boxes!");
+        return;
+      }
+
+      let finalScore = (dScore + eScore) - deductions;
+      document.getElementById("gymScoreResult").textContent =
+        "Final Score for " + visitorName + ": " + finalScore.toFixed(2) + " points";
+    }
+
+    function resetCalculator() {
+      let sure = window.confirm("Are you sure you want to clear the score inputs?");
+      if (sure) {
+        document.getElementById("difficultyScore").value = "";
+        document.getElementById("executionScore").value = "";
+        document.getElementById("deductionScore").value = "";
+        document.getElementById("gymScoreResult").textContent = "Final Score: --";
+      }
+    }
+
+    function startTriviaQuiz() {
+      let score = 0;
+
+      let answer1 = parseInt(window.prompt("Question 1: How many events are in Women's Artistic Gymnastics? (Enter a number)"));
+      if (answer1 === 4) {
+        score += 1;
+        window.alert("Correct! Vault, Uneven Bars, Balance Beam, and Floor Exercise (4 events).");
+      } else {
+        window.alert("Not quite! There are 4 events: Vault, Uneven Bars, Balance Beam, and Floor.");
+      }
+
+      let answer2 = parseInt(window.prompt("Question 2: How old was Naila in the gymnastics competition video? (Enter a number)"));
+      if (answer2 === 11) {
+        score += 1;
+        window.alert("Spot on! She was 11 years old in that video. Your final score is " + score + " out of 2!");
+      } else {
+        window.alert("Oops, she was 11 years old in that video! Your final score is " + score + " out of 2.");
+      }
+    }
+  </script>
+</body>
+</html>

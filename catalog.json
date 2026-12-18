@@ -1,0 +1,2907 @@
+{
+  "grades": [
+    {
+      "grade": 7,
+      "group": "Red",
+      "folderName": "Project Smt 1_Grade 7 Red_2026",
+      "projects": [
+        {
+          "id": "4e1842eebad055068db6",
+          "grade": 7,
+          "group": "Red",
+          "title": "Mochi Cheesecake",
+          "student": "Canayya_Aurora_Kimora_denzel",
+          "members": [
+            "Canayya",
+            "Aurora",
+            "Kimora",
+            "Denzel"
+          ],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 7 Red_2026/Hinovate/Canayya_Aurora_Kimora_denzel",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%207%20Red_2026/Hinovate/Canayya_Aurora_Kimora_denzel/slc_mochi_cheesecake_g7_red_qr.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "slc_mochi_cheesecake_g7_red_qr.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1853561,
+              "url": "./Project%20Smt%201_Grade%207%20Red_2026/Hinovate/Canayya_Aurora_Kimora_denzel/slc_mochi_cheesecake_g7_red_qr.png",
+              "path": "slc_mochi_cheesecake_g7_red_qr.png"
+            }
+          ]
+        },
+        {
+          "id": "4cb6afef839798788802",
+          "grade": 7,
+          "group": "Red",
+          "title": "Culinary Klepon Cookie",
+          "student": "Cisi_Keisha_Humala_Gorge",
+          "members": [
+            "Cisi",
+            "Keisha",
+            "Humala",
+            "Gorge"
+          ],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 7 Red_2026/Hinovate/Cisi_Keisha_Humala_Gorge",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%207%20Red_2026/Hinovate/Cisi_Keisha_Humala_Gorge/slc_culinary_klepon_cookie_g7_red_qr.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "slc_culinary_klepon_cookie_g7_red_qr.png",
+              "type": "png",
+              "kind": "image",
+              "size": 3413360,
+              "url": "./Project%20Smt%201_Grade%207%20Red_2026/Hinovate/Cisi_Keisha_Humala_Gorge/slc_culinary_klepon_cookie_g7_red_qr.png",
+              "path": "slc_culinary_klepon_cookie_g7_red_qr.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 7,
+      "group": "White",
+      "folderName": "Project Smt 1_Grade 7 White_2026",
+      "projects": [
+        {
+          "id": "93db1809c77900be5661",
+          "grade": 7,
+          "group": "White",
+          "title": "animal cell cake_20261023_135736_0000",
+          "student": "bio art",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 7 White_2026/Subject Project/bio art/animal cell cake_20261023_135736_0000.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%207%20White_2026/Subject%20Project/bio%20art/animal%20cell%20cake_20261023_135736_0000.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "animal cell cake_20261023_135736_0000.png",
+              "type": "png",
+              "kind": "image",
+              "size": 2331136,
+              "url": "./Project%20Smt%201_Grade%207%20White_2026/Subject%20Project/bio%20art/animal%20cell%20cake_20261023_135736_0000.png",
+              "path": "animal cell cake_20261023_135736_0000.png"
+            }
+          ]
+        },
+        {
+          "id": "d01fce531f6f6fa9562f",
+          "grade": 7,
+          "group": "White",
+          "title": "plant cell (art + bio)_Aufar 7 White",
+          "student": "bio art",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 7 White_2026/Subject Project/bio art/plant cell (art + bio)_Aufar 7 White.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%207%20White_2026/Subject%20Project/bio%20art/plant%20cell%20%28art%20%2B%20bio%29_Aufar%207%20White.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "plant cell (art + bio)_Aufar 7 White.png",
+              "type": "png",
+              "kind": "image",
+              "size": 879152,
+              "url": "./Project%20Smt%201_Grade%207%20White_2026/Subject%20Project/bio%20art/plant%20cell%20%28art%20%2B%20bio%29_Aufar%207%20White.png",
+              "path": "plant cell (art + bio)_Aufar 7 White.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 8,
+      "group": "Red",
+      "folderName": "Project Smt 1_Grade 8 Red_2026",
+      "projects": [
+        {
+          "id": "f61a302b06cf0d8aafc0",
+          "grade": 8,
+          "group": "Red",
+          "title": "My personal Website",
+          "student": "Abe",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Abe",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Abe/abe%282%29.jpeg",
+          "fileCount": 5,
+          "extensions": [
+            "html",
+            "jpeg",
+            "mpeg"
+          ],
+          "files": [
+            {
+              "name": "aabeprojek.html",
+              "type": "html",
+              "kind": "web",
+              "size": 3146,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Abe/aabeprojek.html",
+              "pageTitle": "My personal Website",
+              "path": "aabeprojek.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Abe/aabeprojek.html.txt"
+            },
+            {
+              "name": "abe(2).jpeg",
+              "type": "jpeg",
+              "kind": "image",
+              "size": 134135,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Abe/abe%282%29.jpeg",
+              "path": "abe(2).jpeg"
+            },
+            {
+              "name": "abe(3).jpeg",
+              "type": "jpeg",
+              "kind": "image",
+              "size": 76776,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Abe/abe%283%29.jpeg",
+              "path": "abe(3).jpeg"
+            },
+            {
+              "name": "abepoto.jpeg",
+              "type": "jpeg",
+              "kind": "image",
+              "size": 94388,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Abe/abepoto.jpeg",
+              "path": "abepoto.jpeg"
+            },
+            {
+              "name": "myaudio.mpeg",
+              "type": "mpeg",
+              "kind": "audio",
+              "size": 4590027,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Abe/myaudio.mpeg",
+              "path": "myaudio.mpeg"
+            }
+          ]
+        },
+        {
+          "id": "febc50ca48947ac18904",
+          "grade": 8,
+          "group": "Red",
+          "title": "CineWorld",
+          "student": "Adzkiya",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Adzkiya",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Adzkiya/Screenshot%202026-11-24%20at%2019.34.58.png",
+          "fileCount": 3,
+          "extensions": [
+            "html",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "comp sci.html",
+              "type": "html",
+              "kind": "web",
+              "size": 4212,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Adzkiya/comp%20sci.html",
+              "pageTitle": "CineWorld",
+              "path": "comp sci.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Adzkiya/comp%20sci.html.txt"
+            },
+            {
+              "name": "Screenshot 2026-11-24 at 19.34.58.png",
+              "type": "png",
+              "kind": "image",
+              "size": 236075,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Adzkiya/Screenshot%202026-11-24%20at%2019.34.58.png",
+              "path": "Screenshot 2026-11-24 at 19.34.58.png"
+            },
+            {
+              "name": "Screenshot 2026-11-24 at 19.35.39.png",
+              "type": "png",
+              "kind": "image",
+              "size": 254630,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Adzkiya/Screenshot%202026-11-24%20at%2019.35.39.png",
+              "path": "Screenshot 2026-11-24 at 19.35.39.png"
+            }
+          ]
+        },
+        {
+          "id": "b4b71a7f1da405154510",
+          "grade": 8,
+          "group": "Red",
+          "title": "My Website",
+          "student": "Calista",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Calista",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "calista8red.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1266,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Calista/calista8red.html",
+              "pageTitle": "My Website",
+              "path": "calista8red.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Calista/calista8red.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "6a62f01ecaa9a155e063",
+          "grade": 8,
+          "group": "Red",
+          "title": "Explore The World",
+          "student": "Christoper",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Christoper",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "christat.html",
+              "type": "html",
+              "kind": "web",
+              "size": 5504,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Christoper/christat.html",
+              "pageTitle": "Explore The World",
+              "path": "christat.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Christoper/christat.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "8db32b3979db9b95b0cb",
+          "grade": 8,
+          "group": "Red",
+          "title": "BrainSpark | Interactive Learning & Quiz Hub",
+          "student": "Devanlee",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Devanlee",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%20GRADE%208%20COMPUTER%20SCIENCE%20-%20TERM%202%20PROJECT%20DOCUMENTATION%20%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%20Project%20Title_%20Brain.png",
+          "fileCount": 8,
+          "extensions": [
+            "css",
+            "html",
+            "js",
+            "mp3",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "index.html",
+              "type": "html",
+              "kind": "web",
+              "size": 4927,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/index.html",
+              "pageTitle": "BrainSpark | Interactive Learning & Quiz Hub",
+              "path": "index.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/index.html.txt"
+            },
+            {
+              "name": "==================================================================== GRADE 8 COMPUTER SCIENCE - TERM 2 PROJECT DOCUMENTATION ==================================================================== Project Title_ Brain.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1032431,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%20GRADE%208%20COMPUTER%20SCIENCE%20-%20TERM%202%20PROJECT%20DOCUMENTATION%20%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%20Project%20Title_%20Brain.png",
+              "path": "==================================================================== GRADE 8 COMPUTER SCIENCE - TERM 2 PROJECT DOCUMENTATION ==================================================================== Project Title_ Brain.png"
+            },
+            {
+              "name": "computer.png",
+              "type": "png",
+              "kind": "image",
+              "size": 10714,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/computer.png",
+              "path": "computer.png"
+            },
+            {
+              "name": "flask.png",
+              "type": "png",
+              "kind": "image",
+              "size": 6913,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/flask.png",
+              "path": "flask.png"
+            },
+            {
+              "name": "planet.png",
+              "type": "png",
+              "kind": "image",
+              "size": 13055,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/planet.png",
+              "path": "planet.png"
+            },
+            {
+              "name": "audio.mp3",
+              "type": "mp3",
+              "kind": "audio",
+              "size": 1431438,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/audio.mp3",
+              "path": "audio.mp3"
+            },
+            {
+              "name": "script.js",
+              "type": "js",
+              "kind": "web",
+              "size": 4542,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/script.js",
+              "path": "script.js"
+            },
+            {
+              "name": "style.css",
+              "type": "css",
+              "kind": "web",
+              "size": 3125,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Devanlee/style.css",
+              "path": "style.css"
+            }
+          ]
+        },
+        {
+          "id": "5385bf40633dd043373c",
+          "grade": 8,
+          "group": "Red",
+          "title": "Dyandra",
+          "student": "Dyandra",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Dyandra",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 4,
+          "extensions": [
+            "mp4",
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "dydyhtml.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 3132002,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Dyandra/dydyhtml.pdf",
+              "documentId": "5ec24c1388c390dabc6ca107",
+              "path": "dydyhtml.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Dyandra/dydyhtml.pdf"
+            },
+            {
+              "name": "dydyhtml_261124_223423.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 1853240,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Dyandra/dydyhtml_261124_223423.pdf",
+              "documentId": "aca6e0811634069f14be67d2",
+              "path": "dydyhtml_261124_223423.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Dyandra/dydyhtml_261124_223423.pdf"
+            },
+            {
+              "name": "Screen_Recording_20261124_222924_Chrome.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 70864707,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Dyandra/Screen_Recording_20261124_222924_Chrome.mp4",
+              "path": "Screen_Recording_20261124_222924_Chrome.mp4"
+            },
+            {
+              "name": "Screen_Recording_20261124_223357_Chrome.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 23103367,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Dyandra/Screen_Recording_20261124_223357_Chrome.mp4",
+              "path": "Screen_Recording_20261124_223357_Chrome.mp4"
+            }
+          ]
+        },
+        {
+          "id": "7b61404b53d955fa1378",
+          "grade": 8,
+          "group": "Red",
+          "title": "Jeremiah",
+          "student": "Jeremiah",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Jeremiah",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Jeremiah/Kyoto.jpg",
+          "fileCount": 4,
+          "extensions": [
+            "css",
+            "html",
+            "jpg"
+          ],
+          "files": [
+            {
+              "name": "Index.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1778,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Jeremiah/Index.html",
+              "path": "Index.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Jeremiah/Index.html.txt"
+            },
+            {
+              "name": "Kyoto.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 301362,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Jeremiah/Kyoto.jpg",
+              "path": "Kyoto.jpg"
+            },
+            {
+              "name": "Shenzhen.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 234388,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Jeremiah/Shenzhen.jpg",
+              "path": "Shenzhen.jpg"
+            },
+            {
+              "name": "style.css",
+              "type": "css",
+              "kind": "web",
+              "size": 1181,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Jeremiah/style.css",
+              "path": "style.css"
+            }
+          ]
+        },
+        {
+          "id": "288d62c887c222c28705",
+          "grade": 8,
+          "group": "Red",
+          "title": "Stephen Curry Fan Page",
+          "student": "Kenzy",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Kenzy",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "kenzieandCurry.html",
+              "type": "html",
+              "kind": "web",
+              "size": 3934,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Kenzy/kenzieandCurry.html",
+              "pageTitle": "Stephen Curry Fan Page",
+              "path": "kenzieandCurry.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Kenzy/kenzieandCurry.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "95bd57c4072fc75e46f2",
+          "grade": 8,
+          "group": "Red",
+          "title": "Explore Indonesia",
+          "student": "Manik",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Manik",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "yay.html",
+              "type": "html",
+              "kind": "web",
+              "size": 6270,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Manik/yay.html",
+              "pageTitle": "Explore Indonesia",
+              "path": "yay.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Manik/yay.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "baa90d672828794d8e13",
+          "grade": 8,
+          "group": "Red",
+          "title": "Real Madrid UCL Zone",
+          "student": "Naafi",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Naafi",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "Project-Naafi.html",
+              "type": "html",
+              "kind": "web",
+              "size": 7581,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Naafi/Project-Naafi.html",
+              "pageTitle": "Real Madrid UCL Zone",
+              "path": "Project-Naafi.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Naafi/Project-Naafi.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "e58f24831ae9cc939a1f",
+          "grade": 8,
+          "group": "Red",
+          "title": "Cosmic Bites: Intergalactic Cafe",
+          "student": "Neal",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Neal",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "cosmic_bites_intergalactic_cafe.html",
+              "type": "html",
+              "kind": "web",
+              "size": 29607,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Neal/cosmic_bites_intergalactic_cafe.html",
+              "pageTitle": "Cosmic Bites: Intergalactic Cafe",
+              "path": "cosmic_bites_intergalactic_cafe.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Neal/cosmic_bites_intergalactic_cafe.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "ef844af91c6db887446c",
+          "grade": 8,
+          "group": "Red",
+          "title": "AniPulse | Anime Hub & Episode Tracker",
+          "student": "Renata",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Renata",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "renataproject.html",
+              "type": "html",
+              "kind": "web",
+              "size": 10040,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Renata/renataproject.html",
+              "pageTitle": "AniPulse | Anime Hub & Episode Tracker",
+              "path": "renataproject.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Renata/renataproject.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "84844a439a510169a24d",
+          "grade": 8,
+          "group": "Red",
+          "title": "BR signalling",
+          "student": "Samudra",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Samudra",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/caution_aspect.jpg",
+          "fileCount": 7,
+          "extensions": [
+            "html",
+            "jpg",
+            "webp"
+          ],
+          "files": [
+            {
+              "name": "BRsignalling.html",
+              "type": "html",
+              "kind": "web",
+              "size": 8881,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/BRsignalling.html",
+              "pageTitle": "BR signalling",
+              "path": "BRsignalling.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/BRsignalling.html.txt"
+            },
+            {
+              "name": "caution_aspect.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 11249,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/caution_aspect.jpg",
+              "path": "caution_aspect.jpg"
+            },
+            {
+              "name": "danger_aspect.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 10638,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/danger_aspect.jpg",
+              "path": "danger_aspect.jpg"
+            },
+            {
+              "name": "Four-Aspect-Signals.webp",
+              "type": "webp",
+              "kind": "image",
+              "size": 18240,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/Four-Aspect-Signals.webp",
+              "path": "Four-Aspect-Signals.webp"
+            },
+            {
+              "name": "pre-caution_aspect.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 12502,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/pre-caution_aspect.jpg",
+              "path": "pre-caution_aspect.jpg"
+            },
+            {
+              "name": "proceed_aspect.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 11476,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/proceed_aspect.jpg",
+              "path": "proceed_aspect.jpg"
+            },
+            {
+              "name": "Screenshot_2026-02-21_155112.webp",
+              "type": "webp",
+              "kind": "image",
+              "size": 119456,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Samudra/Screenshot_2026-02-21_155112.webp",
+              "path": "Screenshot_2026-02-21_155112.webp"
+            }
+          ]
+        },
+        {
+          "id": "c3915ea8d43bacc56882",
+          "grade": 8,
+          "group": "Red",
+          "title": "The Golden Fork | Restaurant & Cafe",
+          "student": "Selena",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Selena",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "the_golden_fork_fixed (1).html",
+              "type": "html",
+              "kind": "web",
+              "size": 237071,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Selena/the_golden_fork_fixed%20%281%29.html",
+              "pageTitle": "The Golden Fork | Restaurant & Cafe",
+              "path": "the_golden_fork_fixed (1).html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Selena/the_golden_fork_fixed%20%281%29.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "232248a9fbbf5eb66bce",
+          "grade": 8,
+          "group": "Red",
+          "title": "ARTISTRY; A World of Creativity",
+          "student": "Shavone",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Shavone",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "shavonne_website (1).html",
+              "type": "html",
+              "kind": "web",
+              "size": 13739,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Shavone/shavonne_website%20%281%29.html",
+              "pageTitle": "ARTISTRY; A World of Creativity",
+              "path": "shavonne_website (1).html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Shavone/shavonne_website%20%281%29.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "7ffb6f1f4b6359e5a4dd",
+          "grade": 8,
+          "group": "Red",
+          "title": "project",
+          "student": "Sky",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 Red_2026/Subject Project/Porject Websites G8RED/Sky",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "project.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1037,
+              "url": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Sky/project.html",
+              "path": "project.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20Red_2026/Subject%20Project/Porject%20Websites%20G8RED/Sky/project.html.txt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 8,
+      "group": "White",
+      "folderName": "Project Smt 1_Grade 8 White_2026",
+      "projects": [
+        {
+          "id": "52d45a49cdb47b2727b2",
+          "grade": 8,
+          "group": "White",
+          "title": "hinnovate g8 white 1",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Hinovate/hinnovate g8 white 1.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Hinovate/hinnovate%20g8%20white%201.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "hinnovate g8 white 1.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1887416,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Hinovate/hinnovate%20g8%20white%201.png",
+              "path": "hinnovate g8 white 1.png"
+            }
+          ]
+        },
+        {
+          "id": "3f9bffb942c2ed7529c4",
+          "grade": 8,
+          "group": "White",
+          "title": "hinnovate g8 white 2",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Hinovate/hinnovate g8 white 2.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Hinovate/hinnovate%20g8%20white%202.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "hinnovate g8 white 2.png",
+              "type": "png",
+              "kind": "image",
+              "size": 2137843,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Hinovate/hinnovate%20g8%20white%202.png",
+              "path": "hinnovate g8 white 2.png"
+            }
+          ]
+        },
+        {
+          "id": "56e98445cea1e849aa31",
+          "grade": 8,
+          "group": "White",
+          "title": "My Gaming Shop",
+          "student": "Aksa",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Aksa",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "aksacsproject (1).html",
+              "type": "html",
+              "kind": "web",
+              "size": 949,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Aksa/aksacsproject%20%281%29.html",
+              "pageTitle": "My Gaming Shop",
+              "path": "aksacsproject (1).html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Aksa/aksacsproject%20%281%29.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "91856eac9c1afb5ed6b4",
+          "grade": 8,
+          "group": "White",
+          "title": "About Me Ofcourse",
+          "student": "Arteta",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Arteta",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/1.jpg",
+          "fileCount": 8,
+          "extensions": [
+            "html",
+            "jpg",
+            "mp3",
+            "zip"
+          ],
+          "files": [
+            {
+              "name": "My Website.html",
+              "type": "html",
+              "kind": "web",
+              "size": 3442,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/My%20Website.html",
+              "pageTitle": "About Me Ofcourse",
+              "path": "Arteta Website/My Website.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/My%20Website.html.txt"
+            },
+            {
+              "name": "1.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 8132,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/1.jpg",
+              "path": "Arteta Website/1.jpg"
+            },
+            {
+              "name": "2.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 131842,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/2.jpg",
+              "path": "Arteta Website/2.jpg"
+            },
+            {
+              "name": "3.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 54867,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/3.jpg",
+              "path": "Arteta Website/3.jpg"
+            },
+            {
+              "name": "Ed Sheeran - Thinking out Loud.mp3",
+              "type": "mp3",
+              "kind": "audio",
+              "size": 4962606,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/Ed%20Sheeran%20-%20Thinking%20out%20Loud.mp3",
+              "path": "Arteta Website/Ed Sheeran - Thinking out Loud.mp3"
+            },
+            {
+              "name": "Kau Tercipta Bukan Untukku [afPYZQxI0Fc].mp3",
+              "type": "mp3",
+              "kind": "audio",
+              "size": 4585658,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/Kau%20Tercipta%20Bukan%20Untukku%20%5BafPYZQxI0Fc%5D.mp3",
+              "path": "Arteta Website/Kau Tercipta Bukan Untukku [afPYZQxI0Fc].mp3"
+            },
+            {
+              "name": "Rex Orange County - Untitled.mp3",
+              "type": "mp3",
+              "kind": "audio",
+              "size": 2869299,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website/Rex%20Orange%20County%20-%20Untitled.mp3",
+              "path": "Arteta Website/Rex Orange County - Untitled.mp3"
+            },
+            {
+              "name": "Arteta Website.zip",
+              "type": "zip",
+              "kind": "other",
+              "size": 12563778,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Arteta/Arteta%20Website.zip",
+              "path": "Arteta Website.zip"
+            }
+          ]
+        },
+        {
+          "id": "c133d294a6c59c5968a8",
+          "grade": 8,
+          "group": "White",
+          "title": "Hoops Central - Basketball Info & Stats Calculator",
+          "student": "Clayton",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Clayton",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 5,
+          "extensions": [
+            "css",
+            "html",
+            "js",
+            "mp4",
+            "txt"
+          ],
+          "files": [
+            {
+              "name": "index.html",
+              "type": "html",
+              "kind": "web",
+              "size": 3736,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Clayton/index.html",
+              "pageTitle": "Hoops Central - Basketball Info & Stats Calculator",
+              "path": "index.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Clayton/index.html.txt"
+            },
+            {
+              "name": "NBA Sound.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 258594,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Clayton/NBA%20Sound.mp4",
+              "path": "NBA Sound.mp4"
+            },
+            {
+              "name": "project_info.txt",
+              "type": "txt",
+              "kind": "document",
+              "size": 2335,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Clayton/project_info.txt",
+              "path": "project_info.txt"
+            },
+            {
+              "name": "script.js",
+              "type": "js",
+              "kind": "web",
+              "size": 2594,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Clayton/script.js",
+              "path": "script.js"
+            },
+            {
+              "name": "style.css",
+              "type": "css",
+              "kind": "web",
+              "size": 1900,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Clayton/style.css",
+              "path": "style.css"
+            }
+          ]
+        },
+        {
+          "id": "9d7ddd43d8df7438262d",
+          "grade": 8,
+          "group": "White",
+          "title": "PERSONAL WEBSITE!",
+          "student": "daania",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/daania",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo_1-removebg-preview.png",
+          "fileCount": 37,
+          "extensions": [
+            "html",
+            "jfif",
+            "jpg",
+            "mp4",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "index.html",
+              "type": "html",
+              "kind": "web",
+              "size": 7661,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/index.html",
+              "pageTitle": "PERSONAL WEBSITE!",
+              "path": "index.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/index.html.txt"
+            },
+            {
+              "name": "interests.html",
+              "type": "html",
+              "kind": "web",
+              "size": 6921,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/interests.html",
+              "pageTitle": "My Interests!!~",
+              "path": "interests.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/interests.html.txt"
+            },
+            {
+              "name": "vlog - Copy.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 4820083,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/vlog%20-%20Copy.mp4",
+              "path": "vlog - Copy.mp4"
+            },
+            {
+              "name": "Vlog 1.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 7645521,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/Vlog%201.mp4",
+              "path": "Vlog 1.mp4"
+            },
+            {
+              "name": "vlog 2.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 7715428,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/vlog%202.mp4",
+              "path": "vlog 2.mp4"
+            },
+            {
+              "name": "vlog 4.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 16699735,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/vlog%204.mp4",
+              "path": "vlog 4.mp4"
+            },
+            {
+              "name": "vlog.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 4820083,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/vlog.mp4",
+              "path": "vlog.mp4"
+            },
+            {
+              "name": "0839dec397d242efc288693361507d6e.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 8012,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/0839dec397d242efc288693361507d6e.jpg",
+              "path": "0839dec397d242efc288693361507d6e.jpg"
+            },
+            {
+              "name": "1.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1123530,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/1.png",
+              "path": "1.png"
+            },
+            {
+              "name": "2.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1346228,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/2.png",
+              "path": "2.png"
+            },
+            {
+              "name": "27ed1e62b632c81e62443cd941a33747.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 43947,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/27ed1e62b632c81e62443cd941a33747.jpg",
+              "path": "27ed1e62b632c81e62443cd941a33747.jpg"
+            },
+            {
+              "name": "27ed1e62b632c81e62443cd941a33747.png",
+              "type": "png",
+              "kind": "image",
+              "size": 377364,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/27ed1e62b632c81e62443cd941a33747.png",
+              "path": "27ed1e62b632c81e62443cd941a33747.png"
+            },
+            {
+              "name": "295d2066848c2673197c0ba3b8f714a4.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 26580,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/295d2066848c2673197c0ba3b8f714a4.jpg",
+              "path": "295d2066848c2673197c0ba3b8f714a4.jpg"
+            },
+            {
+              "name": "3.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1255218,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/3.png",
+              "path": "3.png"
+            },
+            {
+              "name": "8b61f0baa3f084992c70266e125b5004.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 22404,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/8b61f0baa3f084992c70266e125b5004.jpg",
+              "path": "8b61f0baa3f084992c70266e125b5004.jpg"
+            },
+            {
+              "name": "book.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 242498,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/book.jpg",
+              "path": "book.jpg"
+            },
+            {
+              "name": "photo 1.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 23941,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%201.jpg",
+              "path": "photo 1.jpg"
+            },
+            {
+              "name": "photo 1@.png",
+              "type": "png",
+              "kind": "image",
+              "size": 225162,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%201%40.png",
+              "path": "photo 1@.png"
+            },
+            {
+              "name": "photo 2.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 11270,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%202.jpg",
+              "path": "photo 2.jpg"
+            },
+            {
+              "name": "photo 3.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 29896,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%203.jpg",
+              "path": "photo 3.jpg"
+            },
+            {
+              "name": "photo 4.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 118710,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%204.jpg",
+              "path": "photo 4.jpg"
+            },
+            {
+              "name": "photo 5.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 105790,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%205.jpg",
+              "path": "photo 5.jpg"
+            },
+            {
+              "name": "photo 6 - Copy.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 29828,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%206%20-%20Copy.jpg",
+              "path": "photo 6 - Copy.jpg"
+            },
+            {
+              "name": "photo 6.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 29828,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%206.jpg",
+              "path": "photo 6.jpg"
+            },
+            {
+              "name": "photo 61.png",
+              "type": "png",
+              "kind": "image",
+              "size": 217991,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%2061.png",
+              "path": "photo 61.png"
+            },
+            {
+              "name": "photo 7 - Copy.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 31384,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%207%20-%20Copy.jpg",
+              "path": "photo 7 - Copy.jpg"
+            },
+            {
+              "name": "photo 7.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 31384,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo%207.jpg",
+              "path": "photo 7.jpg"
+            },
+            {
+              "name": "photo_1-removebg-preview.png",
+              "type": "png",
+              "kind": "image",
+              "size": 225162,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/photo_1-removebg-preview.png",
+              "path": "photo_1-removebg-preview.png"
+            },
+            {
+              "name": "picture 1.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 21911,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%201.jpg",
+              "path": "picture 1.jpg"
+            },
+            {
+              "name": "picture 1.png",
+              "type": "png",
+              "kind": "image",
+              "size": 226675,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%201.png",
+              "path": "picture 1.png"
+            },
+            {
+              "name": "picture 2.jfif",
+              "type": "jfif",
+              "kind": "image",
+              "size": 21911,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%202.jfif",
+              "path": "picture 2.jfif"
+            },
+            {
+              "name": "picture 2.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 36082,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%202.jpg",
+              "path": "picture 2.jpg"
+            },
+            {
+              "name": "picture 2.png",
+              "type": "png",
+              "kind": "image",
+              "size": 395081,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%202.png",
+              "path": "picture 2.png"
+            },
+            {
+              "name": "picture 3.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 74550,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%203.jpg",
+              "path": "picture 3.jpg"
+            },
+            {
+              "name": "picture 4.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 132327,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%204.jpg",
+              "path": "picture 4.jpg"
+            },
+            {
+              "name": "picture 8.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 93409,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/picture%208.jpg",
+              "path": "picture 8.jpg"
+            },
+            {
+              "name": "pivture 5.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 30087,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/daania/pivture%205.jpg",
+              "path": "pivture 5.jpg"
+            }
+          ]
+        },
+        {
+          "id": "140dc20171bd3ef03a50",
+          "grade": 8,
+          "group": "White",
+          "title": "My Personal Website",
+          "student": "Elaine",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Elaine",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "elainecompsciproject.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1076,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Elaine/elainecompsciproject.html",
+              "pageTitle": "My Personal Website",
+              "path": "elainecompsciproject.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Elaine/elainecompsciproject.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "13b74036f5075ff811f2",
+          "grade": 8,
+          "group": "White",
+          "title": "all about erick!!",
+          "student": "Erick",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Erick",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project/guitar.jpeg",
+          "fileCount": 6,
+          "extensions": [
+            "html",
+            "jpeg",
+            "mp3",
+            "zip"
+          ],
+          "files": [
+            {
+              "name": "project.html",
+              "type": "html",
+              "kind": "web",
+              "size": 7379,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project/project.html",
+              "pageTitle": "all about erick!!",
+              "path": "project/project.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project/project.html.txt"
+            },
+            {
+              "name": "guitar.jpeg",
+              "type": "jpeg",
+              "kind": "image",
+              "size": 161203,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project/guitar.jpeg",
+              "path": "project/guitar.jpeg"
+            },
+            {
+              "name": "organisation.jpeg",
+              "type": "jpeg",
+              "kind": "image",
+              "size": 218091,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project/organisation.jpeg",
+              "path": "project/organisation.jpeg"
+            },
+            {
+              "name": "photography.jpeg",
+              "type": "jpeg",
+              "kind": "image",
+              "size": 275536,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project/photography.jpeg",
+              "path": "project/photography.jpeg"
+            },
+            {
+              "name": "WhatsApp Video 2026-11-24 at 18.08.07.mp3",
+              "type": "mp3",
+              "kind": "audio",
+              "size": 794049,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project/WhatsApp%20Video%202026-11-24%20at%2018.08.07.mp3",
+              "path": "project/WhatsApp Video 2026-11-24 at 18.08.07.mp3"
+            },
+            {
+              "name": "project.zip",
+              "type": "zip",
+              "kind": "other",
+              "size": 1446863,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Erick/project.zip",
+              "path": "project.zip"
+            }
+          ]
+        },
+        {
+          "id": "864b73901e6d471ad973",
+          "grade": 8,
+          "group": "White",
+          "title": "My Website",
+          "student": "Gissele",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Gissele",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "mywebsite.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1018,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Gissele/mywebsite.html",
+              "pageTitle": "My Website",
+              "path": "mywebsite.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Gissele/mywebsite.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "f732be25404f65026dee",
+          "grade": 8,
+          "group": "White",
+          "title": "Jenifer",
+          "student": "Jenifer",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Jenifer",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Jenifer/Porject%20Websites%20%2814%20Des%202026%20di%2016.28%29%20%281%29.jpg",
+          "fileCount": 2,
+          "extensions": [
+            "jpg"
+          ],
+          "files": [
+            {
+              "name": "Porject Websites (14 Des 2026 di 16.28) (1).jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 1697933,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Jenifer/Porject%20Websites%20%2814%20Des%202026%20di%2016.28%29%20%281%29.jpg",
+              "path": "Porject Websites (14 Des 2026 di 16.28) (1).jpg"
+            },
+            {
+              "name": "Porject Websites (14 Des 2026 di 16.28).jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 3190319,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Jenifer/Porject%20Websites%20%2814%20Des%202026%20di%2016.28%29.jpg",
+              "path": "Porject Websites (14 Des 2026 di 16.28).jpg"
+            }
+          ]
+        },
+        {
+          "id": "11c02a8cf4b5df982c12",
+          "grade": 8,
+          "group": "White",
+          "title": "PADEL WORLD",
+          "student": "Kellen",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Kellen",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padel1.jfif",
+          "fileCount": 7,
+          "extensions": [
+            "html",
+            "jfif",
+            "mp4",
+            "zip"
+          ],
+          "files": [
+            {
+              "name": "padelindex.html",
+              "type": "html",
+              "kind": "web",
+              "size": 18403,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padelindex.html",
+              "pageTitle": "PADEL WORLD",
+              "path": "padelindex.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padelindex.html.txt"
+            },
+            {
+              "name": "padelllll.mp4",
+              "type": "mp4",
+              "kind": "video",
+              "size": 100721177,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padelllll.mp4",
+              "path": "padelllll.mp4"
+            },
+            {
+              "name": "padel1.jfif",
+              "type": "jfif",
+              "kind": "image",
+              "size": 52857,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padel1.jfif",
+              "path": "padel1.jfif"
+            },
+            {
+              "name": "padel2.jfif",
+              "type": "jfif",
+              "kind": "image",
+              "size": 47646,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padel2.jfif",
+              "path": "padel2.jfif"
+            },
+            {
+              "name": "padel3.jfif",
+              "type": "jfif",
+              "kind": "image",
+              "size": 72532,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padel3.jfif",
+              "path": "padel3.jfif"
+            },
+            {
+              "name": "padel9.jfif",
+              "type": "jfif",
+              "kind": "image",
+              "size": 29658,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/padel9.jfif",
+              "path": "padel9.jfif"
+            },
+            {
+              "name": "PADELL.zip",
+              "type": "zip",
+              "kind": "other",
+              "size": 100958567,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Kellen/PADELL.zip",
+              "path": "PADELL.zip"
+            }
+          ]
+        },
+        {
+          "id": "dc7fafabc47ebfa2867f",
+          "grade": 8,
+          "group": "White",
+          "title": "WanderWorld",
+          "student": "Missey",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Missey",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Missey/missey%20html/bali.jpg",
+          "fileCount": 5,
+          "extensions": [
+            "html",
+            "jpg",
+            "zip"
+          ],
+          "files": [
+            {
+              "name": "index1.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1540,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Missey/missey%20html/index1.html",
+              "pageTitle": "WanderWorld",
+              "path": "missey html/index1.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Missey/missey%20html/index1.html.txt"
+            },
+            {
+              "name": "bali.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 2465617,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Missey/missey%20html/bali.jpg",
+              "path": "missey html/bali.jpg"
+            },
+            {
+              "name": "japan.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 2510506,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Missey/missey%20html/japan.jpg",
+              "path": "missey html/japan.jpg"
+            },
+            {
+              "name": "switzerland.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 2809722,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Missey/missey%20html/switzerland.jpg",
+              "path": "missey html/switzerland.jpg"
+            },
+            {
+              "name": "missey html.zip",
+              "type": "zip",
+              "kind": "other",
+              "size": 3054695,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Missey/missey%20html.zip",
+              "path": "missey html.zip"
+            }
+          ]
+        },
+        {
+          "id": "5f39bebe313587984ee5",
+          "grade": 8,
+          "group": "White",
+          "title": "Naila Ayudia Azzahra | Interactive Computer Science Website",
+          "student": "Naila",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Naila",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "new 4.html",
+              "type": "html",
+              "kind": "web",
+              "size": 17204,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Naila/new%204.html",
+              "pageTitle": "Naila Ayudia Azzahra | Interactive Computer Science Website",
+              "path": "new 4.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Naila/new%204.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "7b28c96c4177f5bb3d4f",
+          "grade": 8,
+          "group": "White",
+          "title": "My Personal Website",
+          "student": "Owen",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Owen",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "Owen.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1107,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Owen/Owen.html",
+              "pageTitle": "My Personal Website",
+              "path": "Owen.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Owen/Owen.html.txt"
+            }
+          ]
+        },
+        {
+          "id": "b7ab366ca859a19db32b",
+          "grade": 8,
+          "group": "White",
+          "title": "My website",
+          "student": "Shayna",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Shayna",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Code1Index.png",
+          "fileCount": 21,
+          "extensions": [
+            "html",
+            "jpg",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "PersonalWebsite_Shayna.html",
+              "type": "html",
+              "kind": "web",
+              "size": 342,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/PersonalWebsite_Shayna.html",
+              "pageTitle": "My website",
+              "frameset": true,
+              "path": "PersonalWebsite_Shayna.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/PersonalWebsite_Shayna.html.txt"
+            },
+            {
+              "name": "Menu.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1385,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Menu.html",
+              "pageTitle": "Menu",
+              "path": "Menu.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Menu.html.txt"
+            },
+            {
+              "name": "CodePicture1Legacy.html",
+              "type": "html",
+              "kind": "web",
+              "size": 3721,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/CodePicture1Legacy.html",
+              "path": "CodePicture1Legacy.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/CodePicture1Legacy.html.txt"
+            },
+            {
+              "name": "Header.html",
+              "type": "html",
+              "kind": "web",
+              "size": 393,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Header.html",
+              "path": "Header.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Header.html.txt"
+            },
+            {
+              "name": "Hobby.html",
+              "type": "html",
+              "kind": "web",
+              "size": 2516,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Hobby.html",
+              "path": "Hobby.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Hobby.html.txt"
+            },
+            {
+              "name": "home.html",
+              "type": "html",
+              "kind": "web",
+              "size": 752,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/home.html",
+              "path": "home.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/home.html.txt"
+            },
+            {
+              "name": "Number.html",
+              "type": "html",
+              "kind": "web",
+              "size": 1013,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Number.html",
+              "path": "Number.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Number.html.txt"
+            },
+            {
+              "name": "Code1Index.png",
+              "type": "png",
+              "kind": "image",
+              "size": 32717,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Code1Index.png",
+              "path": "Code1Index.png"
+            },
+            {
+              "name": "Code2Header.png",
+              "type": "png",
+              "kind": "image",
+              "size": 33176,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Code2Header.png",
+              "path": "Code2Header.png"
+            },
+            {
+              "name": "gita.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 55061,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/gita.jpg",
+              "path": "gita.jpg"
+            },
+            {
+              "name": "HobbyCode1.png",
+              "type": "png",
+              "kind": "image",
+              "size": 25386,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/HobbyCode1.png",
+              "path": "HobbyCode1.png"
+            },
+            {
+              "name": "HobbyCode2.png",
+              "type": "png",
+              "kind": "image",
+              "size": 37592,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/HobbyCode2.png",
+              "path": "HobbyCode2.png"
+            },
+            {
+              "name": "HobbyCode3.png",
+              "type": "png",
+              "kind": "image",
+              "size": 35893,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/HobbyCode3.png",
+              "path": "HobbyCode3.png"
+            },
+            {
+              "name": "HobbyCode4.png",
+              "type": "png",
+              "kind": "image",
+              "size": 26135,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/HobbyCode4.png",
+              "path": "HobbyCode4.png"
+            },
+            {
+              "name": "Menu1.png",
+              "type": "png",
+              "kind": "image",
+              "size": 35483,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Menu1.png",
+              "path": "Menu1.png"
+            },
+            {
+              "name": "Menu2.png",
+              "type": "png",
+              "kind": "image",
+              "size": 35750,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Menu2.png",
+              "path": "Menu2.png"
+            },
+            {
+              "name": "Menu3.png",
+              "type": "png",
+              "kind": "image",
+              "size": 36723,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Menu3.png",
+              "path": "Menu3.png"
+            },
+            {
+              "name": "musiccat.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 9280,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/musiccat.jpg",
+              "path": "musiccat.jpg"
+            },
+            {
+              "name": "myphoto.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 114686,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/myphoto.jpg",
+              "path": "myphoto.jpg"
+            },
+            {
+              "name": "Number1.png",
+              "type": "png",
+              "kind": "image",
+              "size": 45207,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Number1.png",
+              "path": "Number1.png"
+            },
+            {
+              "name": "Number2.png",
+              "type": "png",
+              "kind": "image",
+              "size": 39672,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Shayna/Number2.png",
+              "path": "Number2.png"
+            }
+          ]
+        },
+        {
+          "id": "eb31fe4e6bb72e4b23dd",
+          "grade": 8,
+          "group": "White",
+          "title": "My Snack Shop",
+          "student": "Yuvraj",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 8 White_2026/Subject Project/Porject Websites G8WHITE/Yuvraj",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "html"
+          ],
+          "files": [
+            {
+              "name": "yuvi.html",
+              "type": "html",
+              "kind": "web",
+              "size": 3411,
+              "url": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Yuvraj/yuvi.html",
+              "pageTitle": "My Snack Shop",
+              "path": "yuvi.html",
+              "downloadUrl": "./Project%20Smt%201_Grade%208%20White_2026/Subject%20Project/Porject%20Websites%20G8WHITE/Yuvraj/yuvi.html.txt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "group": "Red",
+      "folderName": "Project Smt 1_Grade 9 Red_2026",
+      "projects": [
+        {
+          "id": "632df9cc88b9bf93741a",
+          "grade": 9,
+          "group": "Red",
+          "title": "G9 Red_26_27 G9 Co-Curricular Project (Banner Landscape) (1)",
+          "student": "PE - EL - Math",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 Red_2026/Cocuricullar/PE - EL - Math",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/PE%20-%20EL%20-%20Math/G9%20Red_26_27%20G9%20Co-Curricular%20Project%20%28Banner%20Landscape%29%20%281%29.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "G9 Red_26_27 G9 Co-Curricular Project (Banner Landscape) (1).png",
+              "type": "png",
+              "kind": "image",
+              "size": 2561786,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/PE%20-%20EL%20-%20Math/G9%20Red_26_27%20G9%20Co-Curricular%20Project%20%28Banner%20Landscape%29%20%281%29.png",
+              "path": "G9 Red_26_27 G9 Co-Curricular Project (Banner Landscape) (1).png"
+            }
+          ]
+        },
+        {
+          "id": "08d3a1fc7737e451c5e4",
+          "grade": 9,
+          "group": "Red",
+          "title": "Soc & Phy Alvin Edric Devon Abraham Field Rafa Kenzi",
+          "student": "Soc & Phy Alvin Edric Devon Abraham Field Rafa Kenzi",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 Red_2026/Cocuricullar/Soc & Phy Alvin Edric Devon Abraham Field Rafa Kenzi",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Poster/PHY%20x%20SOC.png",
+          "fileCount": 5,
+          "extensions": [
+            "jpg",
+            "pdf",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "Cocurricular Presentation.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 3031003,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Presentation_Report/Cocurricular%20Presentation.pdf",
+              "documentId": "7a38226d168cc23b2c0f4345",
+              "path": "Presentation_Report/Cocurricular Presentation.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Presentation_Report/Cocurricular%20Presentation.pdf"
+            },
+            {
+              "name": "IMG-20261120-WA0001.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 169439,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Data/IMG-20261120-WA0001.jpg",
+              "path": "Data/IMG-20261120-WA0001.jpg"
+            },
+            {
+              "name": "PHY x SOC.png",
+              "type": "png",
+              "kind": "image",
+              "size": 3284436,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Poster/PHY%20x%20SOC.png",
+              "path": "Poster/PHY x SOC.png"
+            },
+            {
+              "name": "G9 0580 P2 SA1 2026 Review.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 1414151,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Data/G9%200580%20P2%20SA1%202026%20Review.pdf",
+              "documentId": "8ae402a4bb9d92117b20e7ca",
+              "path": "Data/G9 0580 P2 SA1 2026 Review.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Data/G9%200580%20P2%20SA1%202026%20Review.pdf"
+            },
+            {
+              "name": "SA1 Review 1 Grade 9 (QP).docx.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 456379,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Data/SA1%20Review%201%20Grade%209%20%28QP%29.docx.pdf",
+              "documentId": "3bfcc8affc45e5fce39ee8d6",
+              "path": "Data/SA1 Review 1 Grade 9 (QP).docx.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Alvin%20Edric%20Devon%20Abraham%20Field%20Rafa%20Kenzi/Data/SA1%20Review%201%20Grade%209%20%28QP%29.docx.pdf"
+            }
+          ]
+        },
+        {
+          "id": "133bda228c67683d3c90",
+          "grade": 9,
+          "group": "Red",
+          "title": "Soc & Phy Research Jeremy Daffa Becca Olin Arsen Noel Kineta",
+          "student": "Soc & Phy Research Jeremy Daffa Becca Olin Arsen Noel Kineta",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 Red_2026/Cocuricullar/Soc & Phy Research Jeremy Daffa Becca Olin Arsen Noel Kineta",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Jeremy%20Daffa%20Becca%20Olin%20Arsen%20Noel%20Kineta/Uh%20the%20presentation%20n%20poster/Colorful%20Illustrated%20Science%20Information%20Poster_20261124_155717_0000.png",
+          "fileCount": 3,
+          "extensions": [
+            "docx",
+            "pdf",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "Cool presentation slides.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 5519962,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Jeremy%20Daffa%20Becca%20Olin%20Arsen%20Noel%20Kineta/Cool%20presentation%20slides.pdf",
+              "documentId": "e0474beb692e311e15fb1f81",
+              "path": "Cool presentation slides.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Jeremy%20Daffa%20Becca%20Olin%20Arsen%20Noel%20Kineta/Cool%20presentation%20slides.pdf"
+            },
+            {
+              "name": "Colorful Illustrated Science Information Poster_20261124_155717_0000.png",
+              "type": "png",
+              "kind": "image",
+              "size": 554535,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Jeremy%20Daffa%20Becca%20Olin%20Arsen%20Noel%20Kineta/Uh%20the%20presentation%20n%20poster/Colorful%20Illustrated%20Science%20Information%20Poster_20261124_155717_0000.png",
+              "path": "Uh the presentation n poster/Colorful Illustrated Science Information Poster_20261124_155717_0000.png"
+            },
+            {
+              "name": "Untitled document.docx",
+              "type": "docx",
+              "kind": "document",
+              "size": 6687,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Jeremy%20Daffa%20Becca%20Olin%20Arsen%20Noel%20Kineta/Untitled%20document.docx",
+              "documentId": "472e61f021e425ee7537eaea",
+              "path": "Untitled document.docx",
+              "previewUrl": "previews/ce34efb18646b51bab35283fde31e2455230c68b1b839c4a6835a4b8967dda4d.pdf"
+            }
+          ]
+        },
+        {
+          "id": "752cb04046c7bd27f54c",
+          "grade": 9,
+          "group": "Red",
+          "title": "Soc & Phy Research Qiel, Hose, Tristan, Osiel, Lee, Seno, Gio",
+          "student": "Soc & Phy Research Qiel, Hose, Tristan, Osiel, Lee, Seno, Gio",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 Red_2026/Cocuricullar/Soc & Phy Research Qiel, Hose, Tristan, Osiel, Lee, Seno, Gio",
+          "isSingleFile": false,
+          "thumbnail": null,
+          "fileCount": 3,
+          "extensions": [
+            "docx",
+            "pdf",
+            "pptx"
+          ],
+          "files": [
+            {
+              "name": "Phy-socio project.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 616533,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Qiel%2C%20Hose%2C%20Tristan%2C%20Osiel%2C%20Lee%2C%20Seno%2C%20Gio/Phy-socio%20project.pdf",
+              "documentId": "7934e310a9d7c6a1bf641a22",
+              "path": "Phy-socio project.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Qiel%2C%20Hose%2C%20Tristan%2C%20Osiel%2C%20Lee%2C%20Seno%2C%20Gio/Phy-socio%20project.pdf"
+            },
+            {
+              "name": "Blue and White Illustrated Physics Science Presentation.pptx",
+              "type": "pptx",
+              "kind": "presentation",
+              "size": 12045650,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Qiel%2C%20Hose%2C%20Tristan%2C%20Osiel%2C%20Lee%2C%20Seno%2C%20Gio/Blue%20and%20White%20Illustrated%20Physics%20Science%20Presentation.pptx",
+              "documentId": "a07f9380164eab4a68e50033",
+              "path": "Blue and White Illustrated Physics Science Presentation.pptx",
+              "previewUrl": "previews/43af98592b2554850f6fd8bf9ace2bf0a067909fe947eb719d909e306a6d0b26.pdf"
+            },
+            {
+              "name": "PhySocio Product 2.docx",
+              "type": "docx",
+              "kind": "document",
+              "size": 10903,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Qiel%2C%20Hose%2C%20Tristan%2C%20Osiel%2C%20Lee%2C%20Seno%2C%20Gio/PhySocio%20Product%202.docx",
+              "documentId": "8c0b3e50419f35c71475d58a",
+              "path": "PhySocio Product 2.docx",
+              "previewUrl": "previews/a3222164d00e41aacfd8f1b4d34ee13286b3d2f9579ef2ce27ec43e925c40cbf.pdf"
+            }
+          ]
+        },
+        {
+          "id": "1d0b2cb41f10d7aa5e77",
+          "grade": 9,
+          "group": "Red",
+          "title": "Soc & Phy Research Tiffany Aria Alden Shakilla Ari Cia",
+          "student": "Soc & Phy Research Tiffany Aria Alden Shakilla Ari Cia",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 Red_2026/Cocuricullar/Soc & Phy Research Tiffany Aria Alden Shakilla Ari Cia",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Tiffany%20Aria%20Alden%20Shakilla%20Ari%20Cia/Poster-Socio-Physics_.png",
+          "fileCount": 2,
+          "extensions": [
+            "pdf",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "Student_Transportation_Report_List_Format.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 149567,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Tiffany%20Aria%20Alden%20Shakilla%20Ari%20Cia/Student_Transportation_Report_List_Format.pdf",
+              "documentId": "cb6b2da852d39caae1c245a0",
+              "path": "Student_Transportation_Report_List_Format.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Tiffany%20Aria%20Alden%20Shakilla%20Ari%20Cia/Student_Transportation_Report_List_Format.pdf"
+            },
+            {
+              "name": "Poster-Socio-Physics_.png",
+              "type": "png",
+              "kind": "image",
+              "size": 3112732,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20Tiffany%20Aria%20Alden%20Shakilla%20Ari%20Cia/Poster-Socio-Physics_.png",
+              "path": "Poster-Socio-Physics_.png"
+            }
+          ]
+        },
+        {
+          "id": "9bd24c3feaaf3eb834ec",
+          "grade": 9,
+          "group": "Red",
+          "title": "Soc & Phy Research with Alesha Amos Baby Edgar Faiza Fachry Marlyn",
+          "student": "Soc & Phy Research with Alesha Amos Baby Edgar Faiza Fachry Marlyn",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 Red_2026/Cocuricullar/Soc & Phy Research with Alesha Amos Baby Edgar Faiza Fachry Marlyn",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Socio%20Poster.png",
+          "fileCount": 7,
+          "extensions": [
+            "docx",
+            "jpg",
+            "pdf",
+            "png"
+          ],
+          "files": [
+            {
+              "name": "Socio Poster_20261124_154014_0000.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 1301255,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Socio%20Poster_20261124_154014_0000.pdf",
+              "documentId": "5b835212d23138917ea8002a",
+              "path": "Socio Poster_20261124_154014_0000.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Socio%20Poster_20261124_154014_0000.pdf"
+            },
+            {
+              "name": "Timeline.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 53371,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Timeline.pdf",
+              "documentId": "bd0ac6410048d7a9893f5ba4",
+              "path": "Timeline.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Timeline.pdf"
+            },
+            {
+              "name": "Calculation of the speed.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 136927,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Calculation%20of%20the%20speed.jpg",
+              "path": "Calculation of the speed.jpg"
+            },
+            {
+              "name": "report.png",
+              "type": "png",
+              "kind": "image",
+              "size": 2039741,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/report.png",
+              "path": "report.png"
+            },
+            {
+              "name": "Socio Poster.png",
+              "type": "png",
+              "kind": "image",
+              "size": 2618211,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Socio%20Poster.png",
+              "path": "Socio Poster.png"
+            },
+            {
+              "name": "Final Report.docx",
+              "type": "docx",
+              "kind": "document",
+              "size": 216021,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/Final%20Report.docx",
+              "documentId": "808159b837417ba22cb5f4c2",
+              "path": "Final Report.docx",
+              "previewUrl": "previews/f4faaa6c6a0635b3d4c8192f6f4ec2726f72f1ca429d7f4e38d7c42d3c00c43c.pdf"
+            },
+            {
+              "name": "GOOGLE FORM RESPONSE.docx",
+              "type": "docx",
+              "kind": "document",
+              "size": 590266,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Cocuricullar/Soc%20%26%20Phy%20Research%20with%20Alesha%20Amos%20Baby%20Edgar%20Faiza%20Fachry%20Marlyn/GOOGLE%20FORM%20RESPONSE.docx",
+              "documentId": "b00796259992053dd964250d",
+              "path": "GOOGLE FORM RESPONSE.docx",
+              "previewUrl": "previews/7199965b1b71339ac1720bb831305d13e2c54afcd572a47d558214744e2b868c.pdf"
+            }
+          ]
+        },
+        {
+          "id": "65483b083b071d45596e",
+          "grade": 9,
+          "group": "Red",
+          "title": "Biology Geography Breakout",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "Shakila's Group",
+          "source": "Project Smt 1_Grade 9 Red_2026/Hinovate/slc_biology_geography_breakout_shakilas_group_g9_red_qr.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_biology_geography_breakout_shakilas_group_g9_red_qr.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "slc_biology_geography_breakout_shakilas_group_g9_red_qr.png",
+              "type": "png",
+              "kind": "image",
+              "size": 2427282,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_biology_geography_breakout_shakilas_group_g9_red_qr.png",
+              "path": "slc_biology_geography_breakout_shakilas_group_g9_red_qr.png"
+            }
+          ]
+        },
+        {
+          "id": "d94bb4210d6aaef35cbc",
+          "grade": 9,
+          "group": "Red",
+          "title": "Depths of Discovery",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "Edgar's Group",
+          "source": "Project Smt 1_Grade 9 Red_2026/Hinovate/slc_depths_of_discovery_edgars_group_qr.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_depths_of_discovery_edgars_group_qr.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "slc_depths_of_discovery_edgars_group_qr.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1287005,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_depths_of_discovery_edgars_group_qr.png",
+              "path": "slc_depths_of_discovery_edgars_group_qr.png"
+            }
+          ]
+        },
+        {
+          "id": "fce631616ad9bac79d28",
+          "grade": 9,
+          "group": "Red",
+          "title": "Desert Jungle Ocean",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "Aria's Group",
+          "source": "Project Smt 1_Grade 9 Red_2026/Hinovate/slc_desert_jungle_ocean_arias_group_g9_red_qr.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_desert_jungle_ocean_arias_group_g9_red_qr.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "slc_desert_jungle_ocean_arias_group_g9_red_qr.png",
+              "type": "png",
+              "kind": "image",
+              "size": 3052870,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_desert_jungle_ocean_arias_group_g9_red_qr.png",
+              "path": "slc_desert_jungle_ocean_arias_group_g9_red_qr.png"
+            }
+          ]
+        },
+        {
+          "id": "d70687445857bd5f0e6a",
+          "grade": 9,
+          "group": "Red",
+          "title": "Snakes and Ladders",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "Maria's Group",
+          "source": "Project Smt 1_Grade 9 Red_2026/Hinovate/slc_snakes_and_ladders_marias_group_g9_qr.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_snakes_and_ladders_marias_group_g9_qr.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "slc_snakes_and_ladders_marias_group_g9_qr.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1605459,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/slc_snakes_and_ladders_marias_group_g9_qr.png",
+              "path": "slc_snakes_and_ladders_marias_group_g9_qr.png"
+            }
+          ]
+        },
+        {
+          "id": "adb58f6a5e0e858095c8",
+          "grade": 9,
+          "group": "Red",
+          "title": "social media and teenage wellbeing",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 Red_2026/Hinovate/social media and teenage wellbeing.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/social%20media%20and%20teenage%20wellbeing.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "social media and teenage wellbeing.png",
+              "type": "png",
+              "kind": "image",
+              "size": 7004430,
+              "url": "./Project%20Smt%201_Grade%209%20Red_2026/Hinovate/social%20media%20and%20teenage%20wellbeing.png",
+              "path": "social media and teenage wellbeing.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "group": "White",
+      "folderName": "Project Smt 1_Grade 9 White_2026",
+      "projects": [
+        {
+          "id": "98aeecb0d59c065f7920",
+          "grade": 9,
+          "group": "White",
+          "title": "G9 White_26_27 G9 Co-Curricular Project (Banner Landscape) (1)",
+          "student": "PE - EL - Math",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 White_2026/Cocuricullar/PE - EL - Math",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%209%20White_2026/Cocuricullar/PE%20-%20EL%20-%20Math/G9%20White_26_27%20G9%20Co-Curricular%20Project%20%28Banner%20Landscape%29%20%281%29.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "G9 White_26_27 G9 Co-Curricular Project (Banner Landscape) (1).png",
+              "type": "png",
+              "kind": "image",
+              "size": 3045432,
+              "url": "./Project%20Smt%201_Grade%209%20White_2026/Cocuricullar/PE%20-%20EL%20-%20Math/G9%20White_26_27%20G9%20Co-Curricular%20Project%20%28Banner%20Landscape%29%20%281%29.png",
+              "path": "G9 White_26_27 G9 Co-Curricular Project (Banner Landscape) (1).png"
+            }
+          ]
+        },
+        {
+          "id": "ef5a0440b052610ea4f7",
+          "grade": 9,
+          "group": "White",
+          "title": "HInnovate Project Grade 9 White",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 9 White_2026/Hinovate/HInnovate Project Grade 9 White.pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "HInnovate Project Grade 9 White.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 11988791,
+              "url": "./Project%20Smt%201_Grade%209%20White_2026/Hinovate/HInnovate%20Project%20Grade%209%20White.pdf",
+              "documentId": "ef5a0440b052610ea4f7d7ac",
+              "path": "HInnovate Project Grade 9 White.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%209%20White_2026/Hinovate/HInnovate%20Project%20Grade%209%20White.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "group": "Red",
+      "folderName": "Project Smt 1_Grade 10 Red_2026",
+      "projects": [
+        {
+          "id": "80b9680a8cf978f7259a",
+          "grade": 10,
+          "group": "Red",
+          "title": "Business_Add Math of Patrice, Nuel, Venya, Ara",
+          "student": "Cocuricullar_",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Cocuricullar_/Business_Add Math of Patrice, Nuel, Venya, Ara.pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "Business_Add Math of Patrice, Nuel, Venya, Ara.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 13798581,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/Business_Add%20Math%20of%20Patrice%2C%20Nuel%2C%20Venya%2C%20Ara.pdf",
+              "documentId": "80b9680a8cf978f7259ab343",
+              "path": "Business_Add Math of Patrice, Nuel, Venya, Ara.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/Business_Add%20Math%20of%20Patrice%2C%20Nuel%2C%20Venya%2C%20Ara.pdf"
+            }
+          ]
+        },
+        {
+          "id": "b9f15ba10e345cc2ac53",
+          "grade": 10,
+          "group": "Red",
+          "title": "G10 (cocuricullar econ, bio, comsci)",
+          "student": "Cocuricullar_",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Cocuricullar_/G10 (cocuricullar econ, bio, comsci).png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/G10%20%28cocuricullar%20econ%2C%20bio%2C%20comsci%29.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "G10 (cocuricullar econ, bio, comsci).png",
+              "type": "png",
+              "kind": "image",
+              "size": 2804398,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/G10%20%28cocuricullar%20econ%2C%20bio%2C%20comsci%29.png",
+              "path": "G10 (cocuricullar econ, bio, comsci).png"
+            }
+          ]
+        },
+        {
+          "id": "ddf81974302f044f9b97",
+          "grade": 10,
+          "group": "Red",
+          "title": "kokulikuler amath_bs g10 (irsyad, fathih,audrey,keyza)",
+          "student": "Cocuricullar_",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Cocuricullar_/kokulikuler amath_bs g10 (irsyad, fathih,audrey,keyza).pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "kokulikuler amath_bs g10 (irsyad, fathih,audrey,keyza).pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 3175430,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/kokulikuler%20amath_bs%20g10%20%28irsyad%2C%20fathih%2Caudrey%2Ckeyza%29.pdf",
+              "documentId": "ddf81974302f044f9b97def3",
+              "path": "kokulikuler amath_bs g10 (irsyad, fathih,audrey,keyza).pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/kokulikuler%20amath_bs%20g10%20%28irsyad%2C%20fathih%2Caudrey%2Ckeyza%29.pdf"
+            }
+          ]
+        },
+        {
+          "id": "a0a4a0e20fb3beb7dd1e",
+          "grade": 10,
+          "group": "Red",
+          "title": "kokurikuler add math & business (ibel, michael, joyce)",
+          "student": "Cocuricullar_",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Cocuricullar_/kokurikuler add math & business (ibel, michael, joyce).pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "kokurikuler add math & business (ibel, michael, joyce).pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 2448024,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/kokurikuler%20add%20math%20%26%20business%20%28ibel%2C%20michael%2C%20joyce%29.pdf",
+              "documentId": "a0a4a0e20fb3beb7dd1e72c7",
+              "path": "kokurikuler add math & business (ibel, michael, joyce).pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/kokurikuler%20add%20math%20%26%20business%20%28ibel%2C%20michael%2C%20joyce%29.pdf"
+            }
+          ]
+        },
+        {
+          "id": "0f2245a43541e620dec8",
+          "grade": 10,
+          "group": "Red",
+          "title": "kokurikuler bio & econ (sitna,ibel, keyza, irsyad, fathih)",
+          "student": "Cocuricullar_",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Cocuricullar_/kokurikuler bio & econ (sitna,ibel, keyza, irsyad, fathih).pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "kokurikuler bio & econ (sitna,ibel, keyza, irsyad, fathih).pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 1027327,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/kokurikuler%20bio%20%26%20econ%20%28sitna%2Cibel%2C%20keyza%2C%20irsyad%2C%20fathih%29.pdf",
+              "documentId": "0f2245a43541e620dec8a6a3",
+              "path": "kokurikuler bio & econ (sitna,ibel, keyza, irsyad, fathih).pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Cocuricullar_/kokurikuler%20bio%20%26%20econ%20%28sitna%2Cibel%2C%20keyza%2C%20irsyad%2C%20fathih%29.pdf"
+            }
+          ]
+        },
+        {
+          "id": "57323eecd2ca0a140800",
+          "grade": 10,
+          "group": "Red",
+          "title": "HINNOVATE G10 Audrey, Kamila, Fathih, Ara",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Hinovate/HINNOVATE G10 Audrey, Kamila, Fathih, Ara.pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "HINNOVATE G10 Audrey, Kamila, Fathih, Ara.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 3152902,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/HINNOVATE%20G10%20Audrey%2C%20Kamila%2C%20Fathih%2C%20Ara.pdf",
+              "documentId": "57323eecd2ca0a140800f9dc",
+              "path": "HINNOVATE G10 Audrey, Kamila, Fathih, Ara.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/HINNOVATE%20G10%20Audrey%2C%20Kamila%2C%20Fathih%2C%20Ara.pdf"
+            }
+          ]
+        },
+        {
+          "id": "5d83fd746eef110a0032",
+          "grade": 10,
+          "group": "Red",
+          "title": "ibel, sitna, irsyad, nuel hinnovate project",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Hinovate/ibel, sitna, irsyad, nuel hinnovate project.pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "ibel, sitna, irsyad, nuel hinnovate project.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 3300878,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/ibel%2C%20sitna%2C%20irsyad%2C%20nuel%20hinnovate%20project.pdf",
+              "documentId": "5d83fd746eef110a0032e156",
+              "path": "ibel, sitna, irsyad, nuel hinnovate project.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/ibel%2C%20sitna%2C%20irsyad%2C%20nuel%20hinnovate%20project.pdf"
+            }
+          ]
+        },
+        {
+          "id": "0aaaf36a6cf75e576af0",
+          "grade": 10,
+          "group": "Red",
+          "title": "PROPOSAL HINNOVATE G10 Audrey, Kamila, Fathih, Ara",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Hinovate/PROPOSAL HINNOVATE G10 Audrey, Kamila, Fathih, Ara.pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "PROPOSAL HINNOVATE G10 Audrey, Kamila, Fathih, Ara.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 4100623,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/PROPOSAL%20HINNOVATE%20G10%20Audrey%2C%20Kamila%2C%20Fathih%2C%20Ara.pdf",
+              "documentId": "0aaaf36a6cf75e576af0129a",
+              "path": "PROPOSAL HINNOVATE G10 Audrey, Kamila, Fathih, Ara.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/PROPOSAL%20HINNOVATE%20G10%20Audrey%2C%20Kamila%2C%20Fathih%2C%20Ara.pdf"
+            }
+          ]
+        },
+        {
+          "id": "36a2219ff83c1c3b558d",
+          "grade": 10,
+          "group": "Red",
+          "title": "White and Red Modern Research Proposal Presentation",
+          "student": "Hinovate",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Hinovate/White and Red Modern Research Proposal Presentation.pdf",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "White and Red Modern Research Proposal Presentation.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 4100623,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/White%20and%20Red%20Modern%20Research%20Proposal%20Presentation.pdf",
+              "documentId": "36a2219ff83c1c3b558d96a8",
+              "path": "White and Red Modern Research Proposal Presentation.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/White%20and%20Red%20Modern%20Research%20Proposal%20Presentation.pdf"
+            }
+          ]
+        },
+        {
+          "id": "97ef08a63e2007e15cd7",
+          "grade": 10,
+          "group": "Red",
+          "title": "Hinnovate G10_ Patrice, Sultan, Keyza, Joyce",
+          "student": "Hinnovate G10_ Patrice, Sultan, Keyza, Joyce",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Hinovate/Hinnovate G10_ Patrice, Sultan, Keyza, Joyce",
+          "isSingleFile": false,
+          "thumbnail": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/Hinnovate%20G10_%20Patrice%2C%20Sultan%2C%20Keyza%2C%20Joyce/IMG-20261118-WA0038.jpg",
+          "fileCount": 4,
+          "extensions": [
+            "jpg",
+            "pdf"
+          ],
+          "files": [
+            {
+              "name": "Proposal.pdf",
+              "type": "pdf",
+              "kind": "document",
+              "size": 29978653,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/Hinnovate%20G10_%20Patrice%2C%20Sultan%2C%20Keyza%2C%20Joyce/Proposal.pdf",
+              "documentId": "726a98f4a457b7d06b14ea59",
+              "path": "Proposal.pdf",
+              "previewUrl": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/Hinnovate%20G10_%20Patrice%2C%20Sultan%2C%20Keyza%2C%20Joyce/Proposal.pdf"
+            },
+            {
+              "name": "IMG-20261118-WA0038.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 94378,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/Hinnovate%20G10_%20Patrice%2C%20Sultan%2C%20Keyza%2C%20Joyce/IMG-20261118-WA0038.jpg",
+              "path": "IMG-20261118-WA0038.jpg"
+            },
+            {
+              "name": "IMG-20261118-WA0039.jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 103031,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/Hinnovate%20G10_%20Patrice%2C%20Sultan%2C%20Keyza%2C%20Joyce/IMG-20261118-WA0039.jpg",
+              "path": "IMG-20261118-WA0039.jpg"
+            },
+            {
+              "name": "IMG-20261118-WA0041(1).jpg",
+              "type": "jpg",
+              "kind": "image",
+              "size": 146086,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Hinovate/Hinnovate%20G10_%20Patrice%2C%20Sultan%2C%20Keyza%2C%20Joyce/IMG-20261118-WA0041%281%29.jpg",
+              "path": "IMG-20261118-WA0041(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": "d72bab827a4d254e5b6a",
+          "grade": 10,
+          "group": "Red",
+          "title": "Canva Link for EL Project",
+          "student": "EL",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Subject Project/EL/Canva Link for EL Project.docx",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "docx"
+          ],
+          "files": [
+            {
+              "name": "Canva Link for EL Project.docx",
+              "type": "docx",
+              "kind": "document",
+              "size": 6700,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Subject%20Project/EL/Canva%20Link%20for%20EL%20Project.docx",
+              "documentId": "d72bab827a4d254e5b6a281d",
+              "path": "Canva Link for EL Project.docx",
+              "previewUrl": "previews/68eeb856f78b6e44fbb09ff14bdc4015bbb9095fdb45d3de8339482098f3930d.pdf"
+            }
+          ]
+        },
+        {
+          "id": "2fe9f7f2eac373020a2e",
+          "grade": 10,
+          "group": "Red",
+          "title": "Canva Links_ Mini Research for Different Type of Schools",
+          "student": "Sociology",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 10 Red_2026/Subject Project/Sociology/Canva Links_ Mini Research for Different Type of Schools.docx",
+          "isSingleFile": true,
+          "thumbnail": null,
+          "fileCount": 1,
+          "extensions": [
+            "docx"
+          ],
+          "files": [
+            {
+              "name": "Canva Links_ Mini Research for Different Type of Schools.docx",
+              "type": "docx",
+              "kind": "document",
+              "size": 7580,
+              "url": "./Project%20Smt%201_Grade%2010%20Red_2026/Subject%20Project/Sociology/Canva%20Links_%20Mini%20Research%20for%20Different%20Type%20of%20Schools.docx",
+              "documentId": "2fe9f7f2eac373020a2ebb2b",
+              "path": "Canva Links_ Mini Research for Different Type of Schools.docx",
+              "previewUrl": "previews/35bfb580814668a4996b9f05edf42ac3a2cbda84df30d856cebb2d17d6f7904d.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "group": "Red",
+      "folderName": "Project Smt 1_Grade 12 Red_2026",
+      "projects": [
+        {
+          "id": "fe593d198ad02fd55d62",
+          "grade": 12,
+          "group": "Red",
+          "title": "G12 SANTYA_EVAN",
+          "student": "Cocuricullar",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 12 Red_2026/Cocuricullar/G12 SANTYA_EVAN.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%2012%20Red_2026/Cocuricullar/G12%20SANTYA_EVAN.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "G12 SANTYA_EVAN.png",
+              "type": "png",
+              "kind": "image",
+              "size": 1510945,
+              "url": "./Project%20Smt%201_Grade%2012%20Red_2026/Cocuricullar/G12%20SANTYA_EVAN.png",
+              "path": "G12 SANTYA_EVAN.png"
+            }
+          ]
+        },
+        {
+          "id": "69bcf130e9decdde9720",
+          "grade": 12,
+          "group": "Red",
+          "title": "G12 VANNES_NOAH",
+          "student": "Cocuricullar",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 12 Red_2026/Cocuricullar/G12 VANNES_NOAH.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%2012%20Red_2026/Cocuricullar/G12%20VANNES_NOAH.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "G12 VANNES_NOAH.png",
+              "type": "png",
+              "kind": "image",
+              "size": 5064848,
+              "url": "./Project%20Smt%201_Grade%2012%20Red_2026/Cocuricullar/G12%20VANNES_NOAH.png",
+              "path": "G12 VANNES_NOAH.png"
+            }
+          ]
+        },
+        {
+          "id": "b40afedcf2b285dcdcdb",
+          "grade": 12,
+          "group": "Red",
+          "title": "PRBL",
+          "student": "Subject Project",
+          "members": [],
+          "teamName": "",
+          "source": "Project Smt 1_Grade 12 Red_2026/Subject Project/PRBL.png",
+          "isSingleFile": true,
+          "thumbnail": "./Project%20Smt%201_Grade%2012%20Red_2026/Subject%20Project/PRBL.png",
+          "fileCount": 1,
+          "extensions": [
+            "png"
+          ],
+          "files": [
+            {
+              "name": "PRBL.png",
+              "type": "png",
+              "kind": "image",
+              "size": 2116299,
+              "url": "./Project%20Smt%201_Grade%2012%20Red_2026/Subject%20Project/PRBL.png",
+              "path": "PRBL.png"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "projectCount": 64,
+  "fileCount": 190,
+  "warnings": []
+}

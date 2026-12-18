@@ -1,0 +1,227 @@
+<HTML>
+<head>
+<title>BR signalling</title>
+<h1>British rail signals</h1>
+</head>
+<body>
+<script language="javascript">
+var p0 = document.createElement("p");
+p0.textContent = "British railway signalling uses colour light 4 aspect signals, 3 aspect signals, and even semaphore signals. With signals showing different aspects to indicate to drivers the status of the line ahead. Signals divide sections of the railway into blocks, in which only one train is allowed at a time, with few exceptions.";
+
+var ho = document.createElement("h3");
+ho.textContent = "4 aspect signals";
+
+var fouraspect = document.createElement("img");
+fouraspect.src = "Four-aspect-signals.jpg";
+fouraspect.width = 300;
+fouraspect.height = 200;
+
+document.body.appendChild(p0);
+document.body.appendChild(ho);
+document.body.appendChild(fouraspect);
+
+var hi = document.createElement("h4")
+hi.textContent = "proceed";
+
+document.body.appendChild(hi);
+
+var proceed = document.createElement("img");
+
+proceed.src = "proceed_aspect.jpg"
+proceed.width = 100;
+proceed.height = 300;
+
+document.body.appendChild(proceed);
+
+var pi = document.createElement("p")
+pi.textContent = "Proceed signal is indicated by a green signal light. It usually means that the train can go as fast as the speed limit.";
+
+document.body.appendChild(pi);
+
+var hw = document.createElement("h4")
+hw.textContent = "preliminary caution";
+
+document.body.appendChild(hw);
+
+var precaution = document.createElement("img");
+
+precaution.src = "pre-caution_aspect.jpg"
+precaution.width = 100;
+precaution.height = 300;
+
+document.body.appendChild(precaution);
+
+var pe = document.createElement("p")
+pe.textContent = "Preliminary caution signal (pre-caution) usually means that the next signal is single caution. It is indicated by a double yellow signal light. Trains above the speed of 75 miles an hour have to reduce their speed. The driver must expect that the next signal is a single caution signal.";
+
+document.body.appendChild(pe);
+
+var he = document.createElement("h4");
+he.textContent = "caution";
+
+document.body.appendChild(he)
+
+var caution = document.createElement("img")
+caution.src = "caution_aspect.jpg"
+caution.width = 100
+caution.height = 300
+
+document.body.appendChild(caution)
+
+var pep = document.createElement("p")
+pep.textContent = "Caution signal aspect is indicated by a single yellow signal light. The train must slow down to a speed of 45 MPH or less. The driver must also expect that the next signal might be danger.";
+
+document.body.appendChild(pep);
+
+var h4 = document.createElement("h4");
+h4.textContent = "Danger";
+
+var danger = document.createElement("img");
+danger.src = "danger_aspect.jpg";
+danger.width = 100
+danger.height = 300
+
+var pa = document.createElement("p")
+pa.textContent = "A danger aspect means that the train must stop. It is indicated by a red signal light. The driver cannot pass the signal at danger without the signaller's premission. Passing the signal at danger is called SPAD (Signal Passed At Danger).";
+
+document.body.appendChild(h4);
+document.body.appendChild(danger);
+document.body.appendChild(pa);
+
+var hx = document.createElement("h2");
+hx.textContent = "4 aspect signals overvirew";
+
+var overview = document.createElement("img");
+overview.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMv2EVECkrEAqQ-MJx_0MsQBkR0zAyVG-6icZUwQNoEx9TwSaD20DDX6cW&s=10";
+overview.width = 500
+overview.height = 300
+
+document.body.appendChild(hx)
+document.body.appendChild(overview)
+
+var hz = document.createElement("h3");
+hz.textContent = "3 aspect signals";
+
+var pz = document.createElement("p");
+pz.textContent = "3 aspect signals have the exact same aspects as 4 aspect signals. The only exception is the fact that 3 aspect signal does not show preliminary caution signal.";
+
+document.body.appendChild(hz);
+document.body.appendChild(pz);
+
+var h7 = document.createElement("h2")
+h7.textContent = "3 aspect signal overview";
+
+var overviewtwo = document.createElement("img");
+overviewtwo.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ7Foy2XdBYnSx9qdMvrwQvmuL-B7tmebRJDkh3yqEWtIN0G5nrC1UIZ8&s=10";
+overviewtwo.width = 350
+overviewtwo.height = 400
+
+document.body.appendChild(h7);
+document.body.appendChild(overviewtwo);
+
+var h8 = document.createElement("h3");
+h8.textContent = "semaphore signals";
+
+var p6 = document.createElement("p");
+p6.textContent = "Semaphore signals function similarly to colour aspect signals, but use an “arm” to display aspects.";
+
+var semaphores = document.createElement("img");
+semaphores.src = "https://static.wikia.nocookie.net/britishrailway/images/3/35/Screenshot_2026-02-21_155112.png/revision/latest/scale-to-width-down/185?cb=20260221205840";
+semaphores.width = 500;
+semaphores.height = 300;
+
+document.body.appendChild(h8);
+document.body.appendChild(p6);
+document.body.appendChild(semaphores);
+
+var h9 = document.createElement("h4")
+h9.textContent = "Proceed";
+
+var proceedsemaphore = document.createElement("img")
+proceedsemaphore.src = "https://static.wikia.nocookie.net/britishrailway/images/f/f1/Red_Semaphore_Proceed.png/revision/latest?cb=20260221215626";
+proceedsemaphore.width = 100
+proceedsemaphore.height = 300
+
+var proceedsemaphoretwo = document.createElement("img")
+proceedsemaphoretwo.src = "https://static.wikia.nocookie.net/britishrailway/images/f/ff/Screenshot_2026-02-21_160804.png/revision/latest?cb=20260221211947";
+proceedsemaphoretwo.width = 100
+proceedsemaphoretwo.height = 300
+
+var p7 = document.createElement("p");
+p7.textContent = "Proceed signal is indicated by a diagonal signal arm or a green signal light at night. It usually means that the train can go as fast as the speed limit.";
+
+document.body.appendChild(h9);
+document.body.appendChild(proceedsemaphore);
+document.body.appendChild(proceedsemaphoretwo);
+document.body.appendChild(p7);
+
+var h10 = document.createElement("h4")
+h10.textContent = "caution";
+
+var cautionsemaphore = document.createElement("img")
+cautionsemaphore.src = "https://static.wikia.nocookie.net/britishrailway/images/0/02/Screenshot_2026-02-21_155447.png/revision/latest?cb=20260221205841";
+cautionsemaphore.width = 100
+cautionsemaphore.height = 300
+
+var p8 = document.createElement("p");
+p8.textContent ="Caution signal aspect is indicated by a single yellow signal light. The train must slow down to a speed of 45 MPH or less. The driver must also expect that the next signal might be danger.";
+
+var p8a = document.createElement("p");
+p8a.textContent = "NOTE : If the signal shows caution and the next signal is at proceed, that means the next signal after that signal is at danger.";
+
+document.body.appendChild(h10);
+document.body.appendChild(cautionsemaphore);
+document.body.appendChild(p8);
+document.body.appendChild(p8a);
+
+var h11 = document.createElement("h4")
+h11.textContent = "Danger";
+
+var dangersemaphore = document.createElement("img")
+dangersemaphore.src = "https://static.wikia.nocookie.net/britishrailway/images/9/9f/Screenshot_2026-02-21_155653.png/revision/latest?cb=20260221205841";
+dangersemaphore.width = 100
+dangersemaphore.height = 300
+
+var p9 = document.createElement("p");
+p9.textContent ="A danger aspect means that the train must stop. The driver cannot pass the signal at danger without the signaller's premission. Passing the signal at danger is called SPAD (Signal Passed At Danger).";
+
+document.body.appendChild(h11);
+document.body.appendChild(dangersemaphore);
+document.body.appendChild(p9);
+
+var h12a = document.createElement("h3")
+h12a.textContent = "Bracket signals";
+
+var p10a = document.createElement("p")
+p10a.textContent = "A bracket signal shows where exactly the train is heading. It functions the same as a feather indicator. When the right signal arm is at proceed, then the train is routed onto the right track; if the left signal arm is at proceed, then the train is routed onto the left one.";
+
+var bracket = document.createElement("img")
+bracket.src = "https://static.wikia.nocookie.net/britishrailway/images/7/73/Fayre_home_signal_at_proceed.png/revision/latest?cb=20261204141755";
+bracket.height = 300
+bracket.width = 200
+
+document.body.appendChild(h12a);
+document.body.appendChild(p10a);
+document.body.appendChild(bracket);
+
+var h12 = document.createElement("h1")
+h12.textContent = "Video"
+
+var p10 = document.createElement("p");
+p10.textContent ="Here is a video for more info about British Railway signalling.";
+
+var video = document.createElement("iframe");
+
+video.src = "https://www.youtube.com/embed/wAO3JbXYRnI?start=152";
+video.width = 500;
+video.height = 300;
+video.allowFullscreen = true;
+
+
+document.body.appendChild(h12);
+document.body.appendChild(p10);
+document.body.appendChild(video);
+
+</script>
+</body>
+</HTML>

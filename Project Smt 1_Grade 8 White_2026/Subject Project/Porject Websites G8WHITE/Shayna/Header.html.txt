@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <style>
+            h1 {
+  text-align: center;  font-size: 43px; font-family: Plus Jakarta Sans, sans-serif;
+  color: #1d1d20;
+}
+    body {background-color: 
+        rgb(255, 255, 255);
+
+}
+
+.center-text {
+  text-align: center;
+}
+        </style>
+    </head>
+    <body>
+        <h1>-------    My personal Website    -------</h1>
+    </body>
+</html>

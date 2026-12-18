@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real Madrid UCL Zone</title>
+    <meta charset="UTF-8">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f5f5f5;
+            color: #222;
+        }
+
+        header {
+            background-color: #101b35;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        nav {
+            background-color: #c5a04b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 30px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #b18a32;
+        }
+
+        img {
+            width: 30%;
+            height: 190px;
+            object-fit: cover;
+            margin: 1%;
+            border-radius: 5px;
+        }
+
+        .gold {
+            color: #c5a04b;
+        }
+
+        button {
+            background-color: #c5a04b;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #e2c36d;
+        }
+
+        video {
+            width: 100%;
+            max-width: 750px;
+        }
+
+        footer {
+            background-color: #101b35;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            img {
+                width: 95%;
+                height: auto;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>REAL MADRID</h1>
+
+    <h2 class="gold">THE KINGS OF EUROPE</h2>
+
+    <p>Welcome to the Real Madrid Champions League Zone!</p>
+
+</header>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a href="#about">About</a>
+
+    <a href="#history">History</a>
+
+    <a href="#video">2018 Final</a>
+
+    <a href="#players">Players</a>
+
+</nav>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2>About Real Madrid</h2>
+
+    <p>
+        Real Madrid is one of the most successful football
+        clubs in the world. The club was founded in 1902
+        and is famous for winning many trophies.
+    </p>
+
+    <p>
+        Real Madrid has won 15 UEFA Champions League
+        titles and has some of the greatest football
+        players in history.
+    </p>
+
+    <h3>Club Information</h3>
+
+    <p>Founded: 1902</p>
+
+    <p>Stadium: Santiago Bernabeu</p>
+
+    <p>European Titles: 15</p>
+
+</section>
+
+
+<!-- HISTORY SECTION -->
+
+<section id="history">
+
+    <h2>Champions League History</h2>
+
+    <p>
+        Real Madrid has created many unforgettable
+        moments in the Champions League.
+    </p>
+
+    <h3>2016 - La Undecima</h3>
+
+    <img
+    src="https://static.klix.ba/media/images/vijesti/b_160528107.jpg?v=2"
+    alt="Real Madrid 2016 Champions League">
+
+    <p>
+        Real Madrid defeated Atletico Madrid
+        in a penalty shootout to win their
+        11th European title.
+    </p>
+
+
+    <h3>2018 - Three Titles in a Row</h3>
+
+    <img
+    src="https://www.si.com/.image/t_share/MTY4MDMxMjg0Nzg2MTc3NDA4/real-madrid-v-liverpool-uefa-champions-league-final-5b09cfd27134f61360000003jpg.jpg"
+    alt="Real Madrid 2018 Champions League">
+
+    <p>
+        Real Madrid defeated Liverpool 3-1
+        in the 2018 Champions League Final.
+        This was their third consecutive title.
+    </p>
+
+
+    <h3>2022 - La Decimocuarta</h3>
+
+    <img
+    src="https://static.gazetaesportiva.com/uploads/imagem/2022/05/28/000_32BG83J-1024x683.jpg"
+    alt="Real Madrid 2022 Champions League">
+
+    <p>
+        Real Madrid defeated Liverpool 1-0
+        to win their 14th Champions League trophy.
+    </p>
+
+</section>
+
+
+<!-- 2018 FINAL VIDEO -->
+
+<section id="video">
+
+    <h2>2018 UEFA Champions League Final</h2>
+
+    <p>
+        The 2018 Champions League Final took place
+        in Kyiv, Ukraine, on 26 May 2018.
+    </p>
+
+    <p>
+        Real Madrid played against Liverpool.
+        Before the match, the players walked onto
+        the pitch while the famous Champions League
+        anthem was playing.
+    </p>
+
+    <h3>Real Madrid vs Liverpool - 2018 Final</h3>
+
+    <video controls>
+
+        <source src="ucl-final.mp4" type="video/mp4">
+
+        Your browser does not support the video element.
+
+    </video>
+
+    <p>
+        Video: 2018 Champions League Final
+        team presentation and anthem.
+    </p>
+
+</section>
+
+
+<!-- INTERACTIVE PLAYER SECTION -->
+
+<section id="players">
+
+    <h2>Find a Real Madrid Player</h2>
+
+    <p>
+        Click the button below and enter a player's
+        shirt number from the 2018 starting lineup.
+    </p>
+
+    <button onclick="findPlayer()">
+        Find a Player
+    </button>
+
+    <p id="result"></p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>HALA MADRID!</h2>
+
+    <p>Grade 8 Computer Science Project</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// Variables
+
+var playerNumber;
+var playerName;
+
+
+// Function to find a player
+
+function findPlayer() {
+
+    // Get input from the user
+
+    playerNumber = prompt("Enter a player's shirt number:");
+
+    // Convert input into a number
+
+    playerNumber = parseInt(playerNumber);
+
+    // Find the player
+
+    if (playerNumber == 1) {
+
+        playerName = "Keylor Navas";
+
+    }
+
+    else if (playerNumber == 2) {
+
+        playerName = "Dani Carvajal";
+
+    }
+
+    else if (playerNumber == 4) {
+
+        playerName = "Sergio Ramos";
+
+    }
+
+    else if (playerNumber == 5) {
+
+        playerName = "Raphael Varane";
+
+    }
+
+    else if (playerNumber == 7) {
+
+        playerName = "Cristiano Ronaldo";
+
+    }
+
+    else if (playerNumber == 8) {
+
+        playerName = "Toni Kroos";
+
+    }
+
+    else if (playerNumber == 9) {
+
+        playerName = "Karim Benzema";
+
+    }
+
+    else if (playerNumber == 10) {
+
+        playerName = "Luka Modric";
+
+    }
+
+    else if (playerNumber == 12) {
+
+        playerName = "Marcelo";
+
+    }
+
+    else if (playerNumber == 14) {
+
+        playerName = "Casemiro";
+
+    }
+
+    else if (playerNumber == 22) {
+
+        playerName = "Isco";
+
+    }
+
+    else {
+
+        playerName = "Player not found";
+
+    }
+
+
+    // Display the result
+
+    if (playerNumber > 0 && playerName != "Player not found") {
+
+        alert("The player is " + playerName);
+
+        document.getElementById("result").innerHTML =
+        "You selected number " + playerNumber +
+        ". The player is " + playerName + "!";
+
+    }
+
+    else {
+
+        alert("Please enter a valid player number.");
+
+        document.getElementById("result").innerHTML =
+        "Player not found. Please try again.";
+
+    }
+
+
+    // Confirm method
+
+    var answer = confirm("Would you like to search again?");
+
+    if (answer == true) {
+
+        findPlayer();
+
+    }
+
+    else {
+
+        alert("Thank you for visiting Real Madrid UCL Zone!");
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

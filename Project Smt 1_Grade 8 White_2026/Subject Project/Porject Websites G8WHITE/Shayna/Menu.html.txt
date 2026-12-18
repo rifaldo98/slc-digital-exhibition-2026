@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>Menu</title>
+        <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      line-height: 1.6;
+      color: #edf3ff;
+      background-color: #1d2a39;
+    }
+    h1 {
+      color: #eeeeee; }
+    a {
+  color: #edf3ff;
+}
+
+a:hover {
+  color: #ff6600;
+}
+a:active {
+  color: #f69647;
+}
+  </style>
+    </head>
+    <body>
+        <h1>Menu Navigation</h1>
+        <hr>
+        <p>Click on any of the links to proceed to the other pages.</p>
+        <>
+
+        <ul>
+            <li><a href="home.html" target="mainFrame">Home</a></li>
+            <li><a href="Hobby.html" target="mainFrame">My hobbies</a></li>
+            <hr>
+            <p>Random Features</p>
+            <li><a href="Number.html" target="mainFrame">Random Number Generator</a></li>
+
+        </ul>
+        <br>
+        <hr>
+        <ul>
+        <li><a href="CodePicture1Legacy.html" target="mainFrame">Code of Website</a></li>
+        </ul>
+
+        <FOOTER style="margin-top: 40px; padding-top: 15px; border-top: 1px solid #ccc; text-align: center; font-size: 0.9rem; color: #ffffff;"></FOOTER>>
+            Created by Shayna | Grade 8</p>
+            <p>© 2026 My personal Website</p>
+         </footer>
+
+         <a href="google.com">Visit Google</a>
+         <br>
+
+
+        </FOOTER>
+    </body>
+</html>

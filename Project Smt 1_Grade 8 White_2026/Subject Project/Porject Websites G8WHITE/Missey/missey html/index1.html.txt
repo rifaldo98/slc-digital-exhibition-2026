@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WanderWorld</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🌍 WanderWorld</h1>
+    <p>Explore Beautiful Places Around the World!</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#places">Places</a>
+        <a href="#calculator">Calculator</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to WanderWorld!</h2>
+        <p>Discover amazing destinations and plan your next holiday.</p>
+        <button onclick="welcome()">Click Me!</button>
+    </section>
+
+    <section id="places">
+        <h2>Beautiful Destinations</h2>
+
+        <h3>Bali, Indonesia</h3>
+        <img src="bali.jpg"
+             alt="Bali">
+
+        <h3>Japan</h3>
+        <img src="japan.jpg"
+             alt="Japan">
+
+        <h3>Switzerland</h3>
+        <img src="switzerland.jpg"
+             alt="Switzerland">
+    </section>
+
+    <section id="calculator">
+        <h2>Travel Budget Calculator</h2>
+
+        <p>Enter your budget:</p>
+        <input type="number" id="budget" placeholder="Enter amount">
+
+        <button onclick="calculate()">Calculate</button>
+
+        <p id="result"></p>
+    </section>
+
+    <section>
+        <h2>About Us</h2>
+        <p>WanderWorld helps people discover beautiful places
+        and plan exciting adventures around the world.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 WanderWorld</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

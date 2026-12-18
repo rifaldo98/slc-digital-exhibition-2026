@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: 'unsafe-inline';
+img-src 'self' data: blob: https:; frame-src 'self'; connect-src 'none'; object-src 'none';
+base-uri 'none'; form-action 'none'">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainSpark | Interactive Learning & Quiz Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="top-header">
+    <h1>BrainSpark: Interactive Learning &amp; Quiz Hub</h1>
+    <p id="welcome-banner">Welcome, Learner! Ready to explore and test your knowledge?</p>
+    <button type="button" class="btn-secondary" onclick="personalizeUser()">Personalize Greeting</button>
+
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#learn-section">Explore Topics</a></li>
+        <li><a href="#media-section">Audio Zone</a></li>
+        <li><a href="#quiz-section">Interactive Quiz</a></li>
+        <li><a href="#calculator-section">Study XP Calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="learn-section" class="card-section">
+      <h2>1. Quick Learning Topics</h2>
+      <p>Read the cards below and click the buttons to unlock a bonus fact before taking the quiz!</p>
+
+      <div class="topics-grid">
+        <article class="topic-card">
+          <img
+            src="planet.png"
+            alt="Illustration of a blue planet with a yellow ring in space"
+            width="150"
+            height="120"
+            style="width: 150px; height: 120px; object-fit: contain;">
+          <h3>Space &amp; Astronomy</h3>
+          <p>Our solar system has <strong>8 official planets</strong> orbiting the Sun, with Jupiter being the largest.</p>
+          <button type="button" onclick="revealFact(1)">Reveal Space Fact</button>
+          <p id="fact-1" class="hidden-fact"></p>
+        </article>
+
+        <article class="topic-card">
+          <img
+            src="flask.png"
+            alt="Illustration of a green science flask with bubbles"
+            width="150"
+            height="120"
+            style="width: 150px; height: 120px; object-fit: contain;">
+          <h3>Everyday Science</h3>
+          <p>Pure water boils at <strong>100°C</strong> at sea level and freezes into ice at <strong>0°C</strong>.</p>
+          <button type="button" onclick="revealFact(2)">Reveal Science Fact</button>
+          <p id="fact-2" class="hidden-fact"></p>
+        </article>
+
+        <article class="topic-card">
+          <img
+            src="computer.png"
+            alt="Illustration of a computer monitor displaying HTML5 code"
+            width="150"
+            height="120"
+            style="width: 150px; height: 120px; object-fit: contain;">
+          <h3>Web &amp; Technology</h3>
+          <p><strong>HTML5</strong> builds the structure of a webpage, while <strong>JavaScript</strong> makes it interactive.</p>
+          <button type="button" onclick="revealFact(3)">Reveal Tech Fact</button>
+          <p id="fact-3" class="hidden-fact"></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="media-section" class="card-section">
+      <h2>2. Focus &amp; Discovery Audio</h2>
+      <p>Listen to this audio clip while reviewing your study cards:</p>
+      <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Your browser does not support the HTML5 audio element.
+      </audio>
+    </section>
+
+    <section id="quiz-section" class="card-section">
+      <h2>3. BrainSpark Challenge Quiz</h2>
+      <p>Test what you just learned! Each correct answer earns <strong>10 points</strong>.</p>
+
+      <div class="quiz-controls">
+        <button type="button" class="btn-primary" onclick="startQuiz()">Start Interactive Quiz</button>
+        <button type="button" class="btn-danger" onclick="resetQuiz()">Reset Score</button>
+      </div>
+
+      <div id="quiz-scoreboard" class="result-box">
+        <p><strong>Latest Quiz Score:</strong> <span id="score-display">0 / 30 points (0%)</span></p>
+        <p id="grade-feedback">Click "Start Interactive Quiz" to begin!</p>
+      </div>
+    </section>
+
+    <section id="calculator-section" class="card-section">
+      <h2>4. Daily Study XP Calculator</h2>
+      <p>Enter how many hours you plan to study today (decimals like <strong>1.5</strong> are allowed!):</p>
+
+      <div class="calc-form">
+        <label for="study-hours">Study Hours:</label>
+        <input type="number" id="study-hours" step="0.5" min="0" placeholder="e.g., 1.5">
+        <button type="button" class="btn-primary" onclick="calculateStudyXP()">Calculate XP</button>
+      </div>
+
+      <div id="xp-result" class="result-box">
+        Your study minutes and earned XP will appear here.
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Created by <strong>Devanlee</strong> | Class <strong>8-Red</strong> | Grade 8 Computer Science Term 2 Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

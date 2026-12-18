@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AniPulse | Anime Hub & Episode Tracker</title>
+  <style>
+    /* Clean, modern dark-mode layout */
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+
+    /* Header & Navigation */
+    header {
+      background-color: #020617;
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--card-bg);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+
+    header h1 {
+      color: var(--accent);
+      font-size: 1.8rem;
+    }
+
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+
+    nav a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+
+    /* Main Content Layout */
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+
+    section {
+      margin-bottom: 3rem;
+      background: var(--card-bg);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+
+    h2 {
+      color: var(--accent);
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 0.5rem;
+    }
+
+
+    /* Featured Trailer Video */
+    .media-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+
+    video {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 8px;
+      border: 2px solid #334155;
+    }
+
+
+    /* Anime Grid (3+ Images) */
+    .anime-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+
+    .anime-card {
+      background: #0f172a;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #334155;
+      transition: transform 0.2s;
+    }
+
+
+    .anime-card:hover {
+      transform: translateY(-5px);
+    }
+
+
+    .anime-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+
+    .card-content {
+      padding: 1.2rem;
+    }
+
+
+    .card-content h3 {
+      margin-bottom: 0.5rem;
+    }
+
+
+    /* Interactive Tools Section */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+
+    .tool-box {
+      background: #0f172a;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid #334155;
+    }
+
+
+    label {
+      display: block;
+      margin-top: 1rem;
+      margin-bottom: 0.3rem;
+      color: var(--text-muted);
+    }
+
+
+    input {
+      width: 100%;
+      padding: 0.6rem;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      background: #1e293b;
+      color: white;
+    }
+
+
+    button {
+      margin-top: 1rem;
+      padding: 0.7rem 1.2rem;
+      background-color: var(--accent);
+      color: #020617;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+
+    button:hover {
+      background-color: var(--accent-hover);
+      color: white;
+    }
+
+
+    .result-box {
+      margin-top: 1rem;
+      padding: 0.8rem;
+      background: #1e293b;
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #020617;
+      color: var(--text-muted);
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+
+  <!-- Header and Navigation -->
+  <header>
+    <h1>AniPulse</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#featured">Featured Clip</a></li>
+        <li><a href="#catalog">Top Anime</a></li>
+        <li><a href="#interactive">Binge Calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <!-- Section 1: Video Element -->
+    <section id="featured">
+      <h2>Featured Anime Preview</h2>
+      <p>Watch a sample animation clip below while browsing this season's top-rated series.</p>
+      <div class="media-container">
+        <video controls poster="https://unsplash.com">
+          <source src="https://mozilla.net" type="video/mp4">
+          Your browser does not support the HTML5 video tag.
+        </video>
+      </div>
+    </section>
+
+
+    <!-- Section 2: Catalog with 3+ Images -->
+    <section id="catalog">
+      <h2>Trending Anime Series</h2>
+      <div class="anime-grid">
+        <article class="anime-card">
+          <img src="https://unsplash.com" alt="Neon cyberpunk cityscape representing Cyber Shogun">
+          <div class="card-content">
+            <h3>Cyber Shogun 2099</h3>
+            <p><strong>Genre:</strong> Sci-Fi / Action</p>
+            <p><strong>Rating:</strong> <span id="shogun-score">8.9</span> / 10</p>
+            <button type="button" onclick="rateAnime('Cyber Shogun 2099', 'shogun-score')">Rate This Show</button>
+          </div>
+        </article>
+
+
+        <article class="anime-card">
+          <img src="https://unsplash.com" alt="Mystical floating lanterns representing Spirit Alchemist">
+          <div class="card-content">
+            <h3>Spirit Alchemist</h3>
+            <p><strong>Genre:</strong> Fantasy / Adventure</p>
+            <p><strong>Rating:</strong> <span id="spirit-score">9.2</span> / 10</p>
+            <button type="button" onclick="rateAnime('Spirit Alchemist', 'spirit-score')">Rate This Show</button>
+          </div>
+        </article>
+
+
+        <article class="anime-card">
+          <img src="https://unsplash.com" alt="Starry night sky representing Starlight Drift">
+          <div class="card-content">
+            <h3>Starlight Drift</h3>
+            <p><strong>Genre:</strong> Slice of Life / Drama</p>
+            <p><strong>Rating:</strong> <span id="starlight-score">8.5</span> / 10</p>
+            <button type="button" onclick="rateAnime('Starlight Drift', 'starlight-score')">Rate This Show</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- Section 3: Interactive JS Calculator & Creativity Feature -->
+    <section id="interactive">
+      <h2>Interactive Anime Tools</h2>
+      <div class="tools-grid">
+        
+        <!-- Tool 1: Binge Time Calculator -->
+        <div class="tool-box">
+          <h3>Binge-Watch Time Calculator</h3>
+          <p>Find out how many hours it takes to finish a series.</p>
+          
+          <label for="episodeCount">Number of Episodes:</label>
+          <input type="number" id="episodeCount" placeholder="e.g., 24" min="1">
+
+
+          <label for="episodeLength">Average Episode Length (minutes):</label>
+          <input type="number" id="episodeLength" placeholder="e.g., 23.5" step="0.5" min="1">
+
+
+          <button type="button" onclick="calculateBingeTime()">Calculate Watch Time</button>
+          <div class="result-box" id="bingeResult">Enter details above to see total watch time.</div>
+        </div>
+
+
+        <!-- Tool 2: Watchlist Recommendation (Creativity Challenge) -->
+        <div class="tool-box">
+          <h3>Quick Watchlist Check</h3>
+          <p>Not sure what to watch tonight? Let AniPulse pick based on your mood.</p>
+          <button type="button" onclick="recommendAnime()">Get Random Recommendation</button>
+          <div class="result-box" id="recommendResult">Click the button for a suggestion!</div>
+        </div>
+
+
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <p>&copy; 2026 AniPulse Media Hub. Built with HTML5 &amp; Vanilla JavaScript.</p>
+  </footer>
+
+
+  <!-- JavaScript Functionality -->
+  <script>
+    // 1. JavaScript Variables storing information
+    const siteName = "AniPulse";
+    let totalUserRatings = 0;
+
+
+    // 2. Interactive Binge Calculator using parseInt(), parseFloat(), and multiple operators (*, /, +)
+    function calculateBingeTime() {
+      const rawEpisodes = document.getElementById("episodeCount").value;
+      const rawMinutes = document.getElementById("episodeLength").value;
+
+
+      // Convert string inputs into numerical values
+      const episodes = parseInt(rawEpisodes, 10);
+      const minutesPerEp = parseFloat(rawMinutes);
+
+
+      // Validation check
+      if (isNaN(episodes) || isNaN(minutesPerEp) || episodes <= 0 || minutesPerEp <= 0) {
+        window.alert("Please enter valid positive numbers for both episodes and length!");
+        return;
+      }
+
+
+      // JavaScript Operators: Multiplication (*) and Division (/)
+      const totalMinutes = episodes * minutesPerEp;
+      const totalHours = (totalMinutes / 60).toFixed(1);
+
+
+      // Update DOM dynamically
+      const resultBox = document.getElementById("bingeResult");
+      resultBox.innerHTML = `Total Watch Time: <strong>${totalMinutes} minutes</strong> (${totalHours} hours).`;
+    }
+
+
+    // 3. Window Methods (prompt, alert, confirm) + parseFloat() + Operators (+, /)
+    function rateAnime(animeTitle, elementId) {
+      // Window prompt() method
+      const userInput = window.prompt(`Rate "${animeTitle}" from 1.0 to 10.0:`);
+
+
+      if (userInput === null) return; // User clicked Cancel
+
+
+      const numericScore = parseFloat(userInput);

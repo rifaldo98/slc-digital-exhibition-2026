@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Gaming Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Pixel Game Store</h1>
+<nav>
+<a href="#games">Games</a>
+<a href="#buy">Buy Calculator</a>
+</nav>
+</header>
+<main>
+<section id="games">
+<h2>Top Games</h2>
+<div>
+<img src="fortniteimg.png" alt="Fortnite">
+<p>Fortnite - $0(Free to Play)</p>
+</div>
+<div>
+<img src="cs2img.png" alt="Counter-Strike 2">
+<p>Counter-Strike 2 - $14.99</p>
+</div>
+<div>
+<img src="robloximg.png" alt="Roblox">
+<p>Roblox - $0(Free to Play)</p>
+</div>
+</section>
+<section id="buy">
+<h2>Order Calculator</h2>
+<button type="button" onclick="buyGame()">Calculate Total</button>
+<p id="result"></p>
+</section>
+</main>
+<footer>
+<p>Made by Aksa</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

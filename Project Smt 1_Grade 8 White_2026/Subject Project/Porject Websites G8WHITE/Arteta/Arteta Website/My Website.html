@@ -1,0 +1,108 @@
+<html lang="en">
+<head><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: 'unsafe-inline';
+img-src 'self' data: blob: https:; frame-src 'self'; connect-src 'none'; object-src 'none';
+base-uri 'none'; form-action 'none'">
+    <meta charset="UTF-8">
+    <title>About Me Ofcourse</title>
+</head>
+<body bgcolor="#eef2f3">
+
+    <!-- Header & Navigation -->
+    <header align="center">
+        <h1>Hi, I'm Arteta!</h1>
+        <p>Welcome to my personal website.</p>
+    </header>
+
+    <nav align="center">
+        <a href="#hobbies">My Hobbies</a> | 
+        <a href="#food">Favorite Foods</a> | 
+        <a href="#singing">My Singing</a>
+    </nav>
+
+    <hr>
+
+    <!-- Section 1: Hobbies with 3 Images -->
+    <section id="hobbies" align="center">
+        <h2>My Hobbies</h2>
+        <p>In my free time, I love playing soccer, eating good food, and singing.</p>
+
+        <img src="45b3ea60c265f2fc13c918337f6b5e9b.jpg" alt="" width="200" height="150">
+        <h3>Playing Soccer</h3>
+
+        <img src="35976d92122a95a2e0497eb6f314affb.jpg" alt="" width="200" height="150">
+        <h3>Eating</h3>
+
+        <img src="04d8671a11b30befc2a981660323bdc3.jpg" alt="" width="200" height="150">
+        <h3>Singing</h3>
+    </section>
+
+    <hr>
+
+    <!-- Section 2: Favorite Foods & Interactive JavaScript -->
+    <section id="food" align="center">
+        <h2>My Favorite Foods</h2>
+        <p>My top 3 favorite foods are <b>Rendang</b>, <b>Burger Bangor</b>, and <b>Mie Goreng Indomie</b>!</p>
+        <p>Want to calculate the cost of my favorite meal?</p>
+        <button onclick="calculateFood()">Calculate Food Cost</button>
+    </section>
+
+    <hr>
+
+    <!-- Section 3: Favorite Songs & Audio Elements -->
+    <section id="singing" align="center">
+        <h2>My Singing Corner</h2>
+        <p>Here are my 3 favorite songs:</p>
+
+        <p><b>Untitled</b> – Rex Orange County</p>
+        <audio controls>
+            <source src="untitled.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <p><b>Thinking Out Loud</b> – Ed Sheeran</p>
+        <audio controls>
+            <source src="thinking_out_loud.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <p><b>Kau Tercipta Bukan Untukku (Remix)</b> – Special for Must Nice Me</p>
+        <audio controls>
+            <source src="kau_tercipta_remix.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <hr>
+
+    <footer>
+        &nbsp;
+    </footer>
+
+    <!-- JavaScript Code -->
+    <script>
+        function calculateFood() {
+            // Variables
+            var indomiePrice = 5000;
+            var bangorPrice = 25000;
+
+            // Window prompt() and parseInt()
+            var indomieQty = parseInt(prompt("How many Mie Goreng Indomie (Rp 5.000 each) do you want?", "1"));
+            var bangorQty = parseInt(prompt("How many Burger Bangor (Rp 25.000 each) do you want?", "1"));
+
+            // Operators (* and +)
+            var totalCost = (indomieQty * indomiePrice) + (bangorQty * bangorPrice);
+
+            // Window confirm() and alert()
+            var check = confirm("The total cost is Rp " + totalCost + ". Do you want to confirm?");
+
+            if (check) {
+                alert("Awesome! Your total is Rp " + totalCost + ". Enjoy the food!");
+            } else {
+                alert("Okay, maybe next time!");
+            }
+        }
+    </script>
+
+</body>
+</html>
