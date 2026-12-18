@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>all about erick!!</title>
+    <style>
+        body {
+            font-family: Garamond, serif;
+            background-color: #191939;
+            color: #191939;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            font-family: Garamond, serif;
+            background-color: #1B3A68;
+            color: #F2E199;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            font-family: Garamond, serif;
+            background-color: #6FB8E6;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            font-family: Garamond, serif;
+            color: #191939;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        main {
+            font-family: Garamond, serif;
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        section {
+            font-family: Garamond, serif;
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 3px solid #6FB8E6;
+            border-radius: 8px;
+        }
+
+        h1, h2, p, li, label {
+            font-family: Garamond, serif;
+        }
+
+        h2 {
+            color: #1B3A68;
+        }
+
+        .image-box {
+            text-align: center;
+        }
+
+        .image-box img {
+            border: 3px solid #ECB44D;
+            margin: 10px;
+            border-radius: 6px;
+        }
+
+        input {
+            font-family: Garamond, serif;
+            padding: 6px;
+            margin-top: 5px;
+            margin-bottom: 12px;
+            width: 200px;
+            border: 1px solid #1B3A68;
+        }
+
+        button {
+            font-family: Garamond, serif;
+            background-color: #ECB44D;
+            color: #191939;
+            padding: 10px 16px;
+        }
+
+        .output-box {
+            font-family: Garamond, serif;
+            background-color: #F2E199;
+            color: #191939;
+            padding: 12px;
+        }
+
+        footer {
+            font-family: Garamond, serif;
+            background-color: #1B3A68;
+            color: #F2E199;
+            text-align: left;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>welcome to erick's website!</h1>
+        <p>grade 8 student | vice president of stuco | highfield secondary school bekasi</p>
+    </header>
+
+    <nav>
+        <a href="#about">about me</a>
+        <a href="#hobbies">my hobbies</a>
+        <a href="#gallery">photo gallery</a>
+        <a href="#interactive">interactive zone</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>about me & my achievements</h2>
+            <p>
+                hello! my name is <b>erick</b>, and i am a grade 8 student at
+                <b>highfield secondary school bekasi</b>. welcome to my computer science project!
+            </p>
+            <p><b>my proud achievements:</b></p>
+            <ul>
+                <li>elected as <b>student council vice president</b> at my school.</li>
+                <li>getting straight a's.</li>
+                <li>learned how to play the guitar, piano, and bass <b>independently.</b></li>
+            </ul>
+
+            <p id="welcomeText">click the button below so i can greet you!</p>
+            <button onclick="greetVisitor()">say hello to me!</button>
+        </section>
+
+        <section id="hobbies">
+            <h2>my hobbies &amp; interests</h2>
+            <ul>
+                <li><b>music:</b> i loveee playing musical instruments, especially when im having a bad day.</li>
+                <li><b>basketball:</b> playing basketball with friends keeps me active and teaches teamwork.</li>
+                <li><b>acrylic painting &amp; fitness:</b> i enjoy acrylic painting in my free time and staying healthy through regular workouts.</li>
+            </ul>
+
+            <p><b>listen to a short musical note sample: understand by keshi </b></p>
+            <audio controls src="WhatsApp Video 2026-11-24 at 18.08.07.mp3">
+                your browser does not support the audio tag.
+            </audio>
+        </section>
+
+        <section id="gallery">
+            <h2>my hobby gallery</h2>
+            <p>here are three things i enjoy doing:</p>
+
+            <div class="image-box">
+                <div class="photo-card">
+                    <img src="photography.jpeg" alt="image 1" width="auto" height="300">
+                    <p>taking pictures</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="organisation.jpeg" alt="image 2" width="260" height="170">
+                    <p>spending time with friends.</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="guitar.jpeg" alt="image 3" width="auto" height="300">
+                    <p>playing music and performing with others.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="interactive">
+            <h2>interactive zone: basketball &amp; music practice tracker</h2>
+            <p>enter your weekly practice numbers below to check your basketball shooting percentage and total music practice minutes!</p>
+
+            <label>how many basketball shots did you make out of 10? :</label><br>
+            <input type="number" id="shotsInput" value="7" min="0" max="10"><br>
+
+            <label>how many hours did you practice recorder/music this week?:</label><br>
+            <input type="number" id="hoursInput" value="1.5" step="0.5"><br>
+
+            <button onclick="checkWeeklyStats()">check my weekly stats</button>
+
+            <p class="output-box" id="statsResult">
+                your basketball & music stats will appear here!
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h1>created by erick | computer science project</h1>
+    </footer>
+
+    <script>
+        var visitorName = "friend";
+        var shootingPercent = 0;
+        var musicMinutes = 0;
+
+        function greetVisitor() {
+            visitorName = window.prompt("wsg yo, gimme your name");
+
+            if (visitorName != null && visitorName != "") {
+                alert("nice to meet you, " + visitorName + "! thanks for visiting my page.");
+                document.getElementById("welcomeText").innerHTML = "welcome to my website, <b>" + visitorName + "</b>!";
+            } else {
+                alert("you did not enter a name, so i will call you friend!");
+            }
+        }
+
+        function checkWeeklyStats() {
+            var shots = parseInt(document.getElementById("shotsInput").value);
+            var musicHours = parseFloat(document.getElementById("hoursInput").value);
+
+            shootingPercent = (shots / 10) * 100;
+            musicMinutes = musicHours * 60;
+
+            var feedback = "crazy work my guy, you made " + shootingPercent + "% of your shots and practiced music for " + musicMinutes + " minutes!";
+
+            document.getElementById("statsResult").innerHTML = feedback;
+            alert(feedback);
+        }
+    </script>
+
+</body>
+</html>

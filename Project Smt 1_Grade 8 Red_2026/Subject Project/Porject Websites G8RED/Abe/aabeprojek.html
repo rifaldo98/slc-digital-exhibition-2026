@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My personal Website</title>
+        <style>
+            body {
+                background-color:rgb(255, 255, 255);
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+        </style>
+    </head>
+    <body>       
+
+        <header>
+            <h1>Introduction</h1>
+            <hr>
+                  <script>
+      var visitorName = window.prompt("What is your name?");
+      var visitorHobby = window.prompt("What is your hobby?");
+      var visitorAge = parseInt(window.prompt("What is your age?"));
+
+    document.write("<p> <b>Hello," + " " + visitorName + "." +" " +"Welcome to my website."+ "</b></p>");
+    document.write("<b>I noticed that you enjoy "+ visitorHobby + "</b>.");
+    document.write("<p>You are "+ visitorAge + "</p>.");s
+      </script>
+      <p>I will be giving a short Introdction</p>
+        </header>   
+        <br>
+        <hr>
+
+        <h1>Abby Mario Elmansyah</h1>
+        <img src ="abepoto.jpeg"
+        alt="My personal photograph"
+        width="200">     
+         <article>     
+            <hr>
+            <hr>                       
+         <h2>About Me</h2>
+          <p>My name is Abby Mario Elmansyah              
+             I am Grade 8 student<br>             
+             I enjoy sports, especially football.</p>
+             <br>
+         </article>
+         
+         <div>
+            <h2>My Hobbies</h2>
+            <p>I enjoy My hobbies is to play futsal and football.</p>
+            <p>Achievements is that i have won several trophies in Football.</p>
+            <script>
+                var myhobby = "Soccer"
+                var myhobby2 = "Futsal"
+                if (visitorHobby == myhobby || myhobby2 == visitorHobby)       
+                {
+                    document.write("We have similar hobbies!");
+                } else {
+                    document.write("Looks like we have different hobbies..");
+                }
+            </script>
+            <br>
+            <h2>My Interests</h2>
+            <p>My interest is primarily in movies.</p>
+            <button onclick="Number()">Favorite Number</button>
+            <p id="result"></p>
+
+    <script>
+        var mynumber = 7;
+     function Number() {
+       var usernumber = parseInt(window.prompt("Type out your favorite Number"))
+
+    document.getElementById("result").textContent = "Your favorite number is: " + usernumber; 
+     }
+    
+    </script>
+         </div>    
+                  <BR>      
+         <audio controls>
+            <source src="myaudio.mpeg"
+            type="audio/mpeg">
+         </audio>
+
+         <footer>
+            <hr>
+            <p>Created by Abe | Grade 8</p>
+            <p>© 2026 My personal Website</p>
+                        <a href="" style="display: inline-block; font-family: Arial, sans-serif; font-size: 16px; background-color: #007BFF; color: white; padding: 10px 20px; border-radius: 5px;">
+  ↻ Refresh
+</a>
+         </footer>
+
+         <a href="google.com">Visit Google</a>
+    </body>
+</html>

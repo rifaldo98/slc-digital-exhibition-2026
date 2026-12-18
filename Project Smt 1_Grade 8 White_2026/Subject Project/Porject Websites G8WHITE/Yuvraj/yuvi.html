@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Snack Shop</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+text-align: center;
+margin: 0;
+padding: 0;
+}
+header {
+background-color: #ff6600;
+color: white;
+padding: 15px;
+}
+nav {
+background-color: #333;
+padding: 10px;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+}
+section {
+background-color: white;
+margin: 20px auto;
+padding: 15px;
+width: 80%;
+border-radius: 8px;
+}
+img {
+width: 200px;
+height: 150px;
+margin: 10px;
+border-radius: 5px;
+}
+button {
+background-color: #ff6600;
+color: white;
+border: none;
+padding: 10px 15px;
+cursor: pointer;
+font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🍔 Yummy Snack Shop</h1>
+<p id="welcomeText">Welcome to our online snack store!</p>
+<button onclick="askName()">Enter Your Name</button>
+</header>
+
+<nav>
+<a href="#menu">Menu</a>
+<a href="#video">Promo Video</a>
+<a href="#order">Order Calculator</a>
+</nav>
+
+<section id="menu">
+<h2>Our Menu</h2>
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Cheeseburger">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pepperoni Pizza">
+<img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?w=400" alt="French Fries">
+<p>Burger: $5.00 | Pizza: $8.00 | Fries: $3.50</p>
+</section>
+
+<section id="video">
+<h2>Watch Our Kitchen in Action</h2>
+<video width="400" controls>
+<source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+</section>
+
+<section id="order">
+<h2>Order Price Calculator</h2>
+<p>Burgers ($5.00 each):</p>
+<input type="text" id="burgerBox" placeholder="Enter amount">
+<p>Fries ($3.50 each):</p>
+<input type="text" id="friesBox" placeholder="Enter amount">
+<br><br>
+<button onclick="calculateTotal()">Calculate Price</button>
+<h3 id="totalOutput">Total: $0.00</h3>
+</section>
+
+<footer>
+<p>Created by Yuvraj | Grade 8 ICT Project</p>
+</footer>
+
+<script>
+// Variables
+var burgerPrice = 5.00;
+var friesPrice = 3.50;
+var userName = "Guest";
+
+// Window prompt() and alert()
+function askName() {
+userName = prompt("What is your name?");
+if (userName != "" && userName != null) {
+document.getElementById("welcomeText").innerHTML = "Hello, " + userName + "! Ready to order?";
+alert("Welcome, " + userName + "!");
+}
+}
+
+// Calculator with parseInt(), parseFloat(), operators, and confirm()
+function calculateTotal() {
+var burgerInput = document.getElementById("burgerBox").value;
+var friesInput = document.getElementById("friesBox").value;
+
+// Convert text to numbers
+var burgers = parseInt(burgerInput);
+var fries = parseFloat(friesInput);
+
+// Fix empty boxes so they equal 0
+if (isNaN(burgers)) {
+burgers = 0;
+}
+if (isNaN(fries)) {
+fries = 0;
+}
+
+// Math operators (* and +)
+var total = (burgers * burgerPrice) + (fries * friesPrice);
+
+// Window confirm()
+var buy = confirm("Hi " + userName + ", your total is $" + total + ". Confirm order?");
+
+if (buy == true) {
+document.getElementById("totalOutput").innerHTML = "Order Confirmed! Total: $" + total;
+} else {
+document.getElementById("totalOutput").innerHTML = "Order Cancelled.";
+}
+}
+</script>
+
+</body>
+</html>

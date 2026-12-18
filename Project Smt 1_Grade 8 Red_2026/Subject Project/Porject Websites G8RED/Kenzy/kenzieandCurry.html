@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Stephen Curry Fan Page</title>
+</head>
+<body bgcolor="lightblue">
+
+    <header>
+        <h1>Stephen Curry Fan Page</h1>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#stats">Stats</a> |
+            <a href="#pictures">Pictures</a> |
+            <a href="#video">Video</a> |
+            <a href="#calculator">Calculator</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section id="about">
+            <h2>About Stephen Curry</h2>
+            <p>Stephen Curry is a basketball player for the Golden State Warriors. He wears jersey number 30 and is famous for shooting three-pointers from really far away.</p>
+        </section>
+
+        <hr>
+
+        <section id="stats">
+            <h2>Cool Facts</h2>
+            <ul>
+                <li>Team: Golden State Warriors</li>
+                <li>Jersey Number: 30</li>
+                <li>NBA Championships: 4</li>
+                <li>NBA MVP Awards: 2</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="pictures">
+            <h2>3 Pictures of Steph</h2>
+            <img src="https://en.wikipedia.org/wiki/Stephen_Curry#/media/File:Stephen_Curry_(24511268640)_(cropped).jpg" alt="Stephen Curry dribbling" width="200">
+            <img src="https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Stephen_Curry.jpg#/media/File:Barack_Obama_and_Stephen_Curry.jpg" alt="Stephen Curry with Obama" width="200">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Stephen_Curry_shooting.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="curry smilling" width="250">
+        </section>
+
+        <hr>
+
+        <section id="video">
+            <h2>Basketball Video</h2>
+            <video width="320" controls>
+                <source src="https://www.youtube.com/watch?v=NHhTMh0nURA" >
+            </video>
+        </section>
+
+        <hr>
+
+        <section id="calculator">
+            <h2>3-Point Shooting Calculator</h2>
+            <p>Click the button to see if you can beat Steph Curry (42.6%)!</p>
+            <button onclick="checkScore()">Check My Score</button>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>if i have to choose one person to shoot a basketball and make it, i will choose the goat curry</p>
+    </footer>
+
+    <script>
+        var player = "Stephen Curry";
+        var curryPercent = 42.6;
+        var timesChecked = 0;
+
+        function checkScore() {
+            var ready = window.confirm("Ready to test your 3-point shooting against Stephen Curry?");
+            if (!ready) {
+                return;
+            }
+
+            var madeInput = window.prompt("How many 3-pointers did you make?", "4");
+            var takenInput = window.prompt("How many 3-pointers did you take?", "10");
+            var goalInput = window.prompt("What is your goal percentage?", "35.5");
+
+            var made = parseInt(madeInput);
+            var taken = parseInt(takenInput);
+            var goal = parseFloat(goalInput);
+
+            if (isNaN(made) || isNaN(taken) || isNaN(goal) || taken <= 0 || made < 0 || made > taken) {
+                window.alert("Please enter valid numbers!");
+                return;
+            }
+
+            var myPercent = (made / taken) * 100;
+            timesChecked = timesChecked + 1;
+
+            var message = "You shot " + myPercent.toFixed(1) + "%! ";
+
+            if (myPercent >= curryPercent) {
+                message = message + "Whoa! You beat " + player + "!";
+            } else if (myPercent >= goal) {
+                message = message + "Nice job! You beat your goal of " + goal + "%!";
+            } else {
+                message = message + "Keep practicing to reach your goal of " + goal + "%!";
+            }
+
+            window.alert(message + "\nTimes checked: " + timesChecked);
+        }
+    </script>
+
+</body>
+</html>

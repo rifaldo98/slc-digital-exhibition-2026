@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+  <h1>Explore Beautiful Destinations</h1>
+  <p>Discover amazing places around the world and plan your trip budget</p>
+  <nav aria-label="Destination Navigation">
+       <a href="#kyoto">Kyoto, Japan</a>
+	   <a href="#Shenzhen">Shenzhen, China</a>
+</nav>
+ </header>
+ <main>
+      <section id="kyoto" class="destination-card">
+	      <h2>1. Kyoto, Japan</h2>
+		  <img src="Kyoto.jpg" width="400" height="400" alt="Kyoto"
+          <p>Famous for its traditional wooden shirens, seasonal
+		  cherry blossoms, and quiet bamboo grooves.</p>
+		  <ul>
+		    <li><strong>Region:</strong>Kansai, Japan</li>
+			<li><strong>Best time to visit:</strong> Spring or Autumm</li>
+			<li><strong>Estimated Cost:</strong> $150 per day</li>
+		</ul>
+		<button type="button" onclick="calculateTrip('kyoto', 150)">Plan Kyoto Trip</button>
+	</section>
+	
+	<section id="Shenzhen" class="destination-card"
+	<h2>2. Shenzhen, China</h2>
+	<img src="Shenzhen.jpg" width="400" height="400" alt="shenzhen"
+		<p>Known for its futuristic skyline, tech districts, coastal 
+		parks, and fast-paced modern energy</p>
+		<ul>
+		   <li><strong>Region:</strong>Guangdong, china</li>
+		   <li><strong>Best time to visit</strong>October - December</li>
+		   <li><strong>Estimated Cost</strong> $120 per day</li>
+		</ul>
+		<button type="button" onclick="calculateTrip('Shenzhen', 120)">Plan
+		Shenzhen trip</button>
+	</section>
+</main>
+ <footer>
+    <p>Created for Computer Science Project made by me!!!</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>

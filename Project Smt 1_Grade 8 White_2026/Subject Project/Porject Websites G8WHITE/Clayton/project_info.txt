@@ -1,0 +1,37 @@
+====================================================
+PROJECT DOCUMENTATION - HOOPS CENTRAL
+====================================================
+
+Project Title: Hoops Central - Basketball Info & Stats Calculator
+Name: Clayton Jax Williams
+Class: Grade 8 - White
+
+1. Website Concept & Purpose:
+Hoops Central is an interactive sports information website focused on basketball. Its purpose is to educate visitors about the three main basketball positions while providing a functional Points Per Game (PPG) and season projection calculator.
+
+2. Target Audience:
+Students, casual sports fans, and basketball players who want to learn basic court positions or quickly calculate player performance statistics.
+
+3. JavaScript Features Implemented:
+- Variables Used:
+  * userName, favoriteTeam, playerName: Store text strings entered by the visitor.
+  * totalPoints, gamesPlayed, targetAccuracy: Store converted numerical values.
+  * ppg, seasonProjection, playerTier: Store calculated results and performance status.
+- Operators Used:
+  * Division (/): Calculates average points per game (totalPoints / gamesPlayed).
+  * Multiplication (*): Estimates total points over an 82-game season (ppg * 82).
+  * Comparison (>=): Checks if a player averages 20 or more PPG to assign All-Star status.
+  * Logical (||, !): Validates user inputs to prevent calculation errors.
+- parseInt() and parseFloat():
+  * parseInt() converts totalPoints and gamesPlayed into whole integers.
+  * parseFloat() converts targetAccuracy into a decimal number (e.g., 47.5).
+- Window Object Methods:
+  * prompt(): Collects user names, favorite teams, and player statistics.
+  * confirm(): Asks the user for confirmation before launching the calculator.
+  * alert(): Displays personalized greetings, error warnings, and calculation summaries.
+
+4. HTML5 Elements & Attributes Used:
+- Semantic Structure: <header>, <nav>, <main>, <section>, <article>, and <footer> for a clean, organized layout.
+- Multimedia Elements: Three <img> elements (using src and alt attributes) to showcase basketball positions, and one <audio> element (using the controls attribute) for background arena music.
+- Interactive Triggers: <button> elements with onclick attributes to execute JavaScript functions.
+====================================================

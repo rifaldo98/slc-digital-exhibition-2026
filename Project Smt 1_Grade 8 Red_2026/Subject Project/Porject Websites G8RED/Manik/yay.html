@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Explore Indonesia</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f8f6;
+            color: #333;
+        }
+
+        header {
+            background-color: #087e70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .hero {
+            background-color: #b2dfdb;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        section {
+            padding: 30px 20px;
+			text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 8px #aaa;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #087e70;
+        }
+
+        button {
+            background-color: #087e70;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        button:hover {
+            background-color: #05594f;
+        }
+
+        input {
+            display: block;
+            padding: 10px;
+            margin: 10px auto;
+            width: 250px;
+            max-width: 85%;
+        }
+
+        #result {
+            color: #087e70;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #087e70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Explore Indonesia</h1>
+        <p>Discover the Beauty of Indonesia</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#calculator">Calculator</a>
+            <a href="#music">Music</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Indonesia!</h2>
+        <p>Explore beautiful places and enjoy amazing adventures.</p>
+        <button onclick="welcomeUser()">Start Exploring</button>
+    </section>
+
+    <section id="destinations">
+        <h2>Popular Destinations</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600"
+                     alt="Bali">
+                <h3>Bali</h3>
+                <p>Enjoy beautiful beaches and amazing sunsets.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?w=600"
+                     alt="Indonesian landscape">
+                <h3>Mount Bromo</h3>
+                <p>Experience the beauty of mountain landscapes.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600"
+                     alt="Indonesian island">
+                <h3>Raja Ampat</h3>
+                <p>Discover beautiful islands and clear blue water.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="calculator">
+        <h2>Travel Budget Calculator</h2>
+        <p>Calculate your estimated travel budget!</p>
+
+        <input type="number" id="people"
+               placeholder="Number of people">
+
+        <input type="number" id="price"
+               placeholder="Budget per person (Rp)">
+
+        <button onclick="calculateBudget()">Calculate</button>
+
+        <h3 id="result">Your result will appear here.</h3>
+    </section>
+
+    <section id="music">
+        <h2>Enjoy Some Music</h2>
+        <p>Listen to music while exploring our website!</p>
+
+        <audio controls>
+            <source src="Seasons In The Sun (2023 Remaster).mp3"
+                    type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Explore Indonesia | School Project</p>
+    </footer>
+
+    <script>
+
+        let websiteName = "Explore Indonesia";
+        let currency = "Rupiah";
+
+        function welcomeUser() {
+
+            let name = prompt("What is your name?");
+
+            if (name !== null && name !== "") {
+                alert("Welcome " + name + "! Enjoy exploring Indonesia!");
+            } else {
+                alert("Welcome to " + websiteName + "!");
+            }
+        }
+
+        function calculateBudget() {
+
+            let people = parseInt(document.getElementById("people").value);
+            let price = parseInt(document.getElementById("price").value);
+
+            if (isNaN(people) || isNaN(price) ||
+                people <= 0 || price <= 0) {
+
+                alert("Please enter valid numbers!");
+                return;
+            }
+
+            let total = people * price;
+            let extra = total * 0.1;
+            let finalBudget = total + extra;
+
+            document.getElementById("result").innerHTML =
+                "Number of people: " + people +
+                "<br>Budget per person: Rp " + price.toLocaleString("id-ID") +
+                "<br>Extra 10%: Rp " + extra.toLocaleString("id-ID") +
+                "<br><br>Total Budget: Rp " +
+                finalBudget.toLocaleString("id-ID");
+
+            let answer = confirm("Your budget is calculated. Continue?");
+
+            if (answer) {
+                alert("Have a wonderful trip!");
+            } else {
+                alert("You can calculate again!");
+            }
+        }
+
+    </script>
+
+</body>
+</html>

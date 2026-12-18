@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/_SLC_Dashboard/.previews/
+/_SLC_Dashboard/catalog.json
+/_SLC_Dashboard/github-pages/
+/_SLC_Dashboard/pages-site/

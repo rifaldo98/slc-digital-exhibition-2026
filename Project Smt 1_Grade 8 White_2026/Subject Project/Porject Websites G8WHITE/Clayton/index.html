@@ -1,0 +1,76 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoops Central - Basketball Info & Stats Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏀 Hoops Central</h1>
+        <p>Your Ultimate Hub for Basketball Positions, Rules, and Player Stats</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About Basketball</a></li>
+                <li><a href="#positions">Player Positions</a></li>
+                <li><a href="#media">Court Atmosphere</a></li>
+                <li><a href="#calculator">PPG Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>Welcome to the World of Basketball</h2>
+            <p>Basketball is a fast-paced team sport played by two teams of five players on a rectangular court. The main objective is to shoot a basketball through the defender's hoop while preventing the opposing team from scoring.</p>
+            <button onclick="greetFan()">Click for Personal Greeting</button>
+        </section>
+
+        <section id="positions">
+            <h2>3 Core Basketball Positions</h2>
+            <div class="basketball-gallery">
+                <article class="position-card">
+                    <img src="https://images2.minutemediacdn.com/image/upload/c_fill,w_1200,ar_1:1,f_auto,q_auto,g_auto/shape/cover/sport/e8fe948af9747df095d3df8b2b7877468b3b1dcba4bad1bf377928c69fa7e48e.jpg" alt="Point Guard dribbling a basketball">
+                    <h3>Point Guard (PG)</h3>
+                    <p>Known as the floor general, the Point Guard directs the team's offense and passes the ball to set up plays.</p>
+                </article>
+
+                <article class="position-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCYBAl3x8GeXb4zUSMtDIp1OZlNnuDd80AzpltcPNl6X0t7nnm1mlXEOXh&s=10" alt="Small Forward taking a jump shot">
+                    <h3>Small Forward (SF)</h3>
+                    <p>The most versatile player on the court, capable of scoring from outside and driving aggressively to the basket.</p>
+                </article>
+
+                <article class="position-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKzsVIfzoEVuyUK_9Gi_JAYunxD2bnpgDRfy33yBpvWOcIdvVPTP80-U3R&s=10" alt="Basketball hoop and backboard">
+                    <h3>Center (C)</h3>
+                    <p>Usually the tallest player on the team, dominating the paint to grab rebounds and block shots.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="media">
+            <h2>Game Day Atmosphere</h2>
+            <p>Listen to upbeat arena background music while exploring player stats:</p>
+            <audio controls>
+                <source src="NBA Sound.mp4" type="audio/mpeg">
+                Your browser does not support the HTML5 audio element.
+            </audio>
+        </section>
+
+        <section id="calculator">
+            <h2>Player Stats Calculator (PPG & Shooting)</h2>
+            <p>Calculate a player's <strong>Points Per Game (PPG)</strong>, season projection, and shooting target!</p>
+            <button onclick="calculateStats()">Calculate Player Stats</button>
+            <div id="stats-result" class="result-box">Your calculated player stats will appear here...</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hoops Central. Built for HTML5 & JavaScript Web Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
